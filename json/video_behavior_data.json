@@ -1,0 +1,95 @@
+[
+    {
+        "File Name": "tiktok_dave_mik_6951524182735867142.mp4",
+        "Annotation Description": "This video depicts one adult simulating the experience of a person smoking weed the first time. The person is seeking secondary reinforcement (peer) as a positive reinforcer. This positive reinforcement leads to the behavior that uses the drug. In using the drug, the person receives social rewards that reinforce the continuing behavior. Additionally, the state of the first time user is anxious which leads to increased arousal. As a result, the first time user experiences an unconditioned panic response in which the user believes their nose to be bleeding heavily.",
+        "Behavior Identified": [
+            "setting : drug-related",
+            "reinforcement : positive",
+            "reinforcer : secondary",
+            "reward : social reward",
+            "state :  anxious, arousal",
+            "response : conditioned panic response"
+        ],
+        "Definition": "",
+        "Reasoning": "",
+        "Time Stamp": ""
+    },
+    {
+        "File Name": "https://ksuemailprod.sharepoint.com/:v:/s/SPAR-KG/ET8K7errICNMm3WTVKsqTusBpQWevsAFnChfWBcY6YXVGg?e=5R7Zkb",
+        "Annotation Description": "This video contains two adults comparing the different experiences of being under the influence of two drugs. The first observes low levels of arousal and seeks low levels of stimulation. In the first drug, the low levels of arousal cue a calmer environmental state and less impulsive behaviors. The second drug in the comparison increases arousal levels and encourages stimulation-seeking behaviors as evidenced by the behaviors of the person who appears second. This state contains a lack of impulse control and unpredictable behaviors.",
+        "Behavior Identified": [
+            "setting : drug-related",
+            "state : less impulsive , low-level arousal",
+            "state_type : environmental state",
+            "non_associative_learning : low-level stimulation",
+            "environmental_state : cue",
+            "state_change :  high level of impulse , high level of arousal",
+            "behavior_transition_type : stimulation seeking behavior"
+        ],
+        "Definition": "",
+        "Reasoning": "",
+        "Time Stamp": ""
+    },
+    {
+        "File Name": "tiktok_kjirstenpatricia_7081739869973794090.mp4",
+        "Annotation Description": "NA - This video contains drug language, but no behaviors related to its use.",
+        "Behavior Identified": [
+            "setting : drug-use"
+        ],
+        "Definition": "",
+        "Reasoning": "",
+        "Time Stamp": ""
+    },
+    {
+        "File Name": "https://ksuemailprod.sharepoint.com/:v:/s/SPAR-KG/EVHrhC7KAdBIs1Algs0yoe4BNFzz4VyjmdeljEM_JNecEg?e=0X8G4A",
+        "Annotation Description": "This video contains a person who is describing an experience smoking with a peer. In this scenario, the peer experiences increased levels of arousal while under the influence. As a result, their emotional state becomes disregulated and the resulting behavior is the admission of attraction to the person depicted in the video.",
+        "Behavior Identified": [
+            "setting : drug-related",
+            "state: arousal, emotional",
+            "outcome : admission to admmission"
+        ],
+        "Definition": "",
+        "Reasoning": "",
+        "Time Stamp": ""
+    },
+    {
+        "File Name": "https://ksuemailprod.sharepoint.com/:v:/s/SPAR-KG/EWnMa6VWkNlDtuUWVwN6apMB3rD5vYN4jYl4cuTax8HaTg?e=FGkWBu",
+        "Annotation Description": "NA - This video contains minimal drug-related language. No abnormal or notable behavior patterns are observed. This video depicts a person who is putting on makeup. Occasionally, the person will cover their mouth to allegedly engage in drug behavior. However, the viewer cannot see what is behind the hands.",
+        "Behavior Identified": {},
+        "Definition": "",
+        "Reasoning": "",
+        "Time Stamp": ""
+    },
+    {
+        "File Name": "tiktok_slimesage_6975606488198810885.mp4",
+        "Annotation Description": "This video shows a person describing their relationship with the present drug. The person describes how the drug became a habit by associating its use with calm feelings and positive social interactions. The drug was conditioned as a reinforcer through an operant process by consistently using the drug in positive peer interactions. Furthermore, the drug serves as a primary reinforcer for the person in the video via the admission that the person requires the drug to sleep and function throughout the day. This results in behavior cravings for the drug and increased sensitized states that the person now requires the drug use to reduce.",
+        "Behavior Identified": {
+            "setting": "drug use",
+            "behavior pattern": "habit formation",
+            "reinforcement": "positive",
+            "reinforcer": "primary",
+            "conditioning": "operant",
+            "outcome": "admission to sleep, work",
+            "state_change": "sensitized , cravings"
+        },
+        "Definition": "",
+        "Reasoning": "",
+        "Time Stamp": ""
+    },
+    {
+        "File Name": "tiktok_tahtianasherdenn_7026510501681155375.mp4",
+        "Annotation Description": "NA - This video contains drug language, but no human behaviors related to its use. In this video, no human is observed using or being under the influence of drugs; however, there is an animal, who is not seen in the video, who had consumed the drugs and is sick.",
+        "Behavior Identified": {},
+        "Definition": "",
+        "Reasoning": "",
+        "Time Stamp": ""
+    },
+    {
+        "File Name": "tiktok_thewickedmunchies_6933749962182364422.mp4",
+        "Annotation Description": "NA - This video contains drug-related language via emojis. This video also does not contain any drug-related behaviors since the subject of the video is a lighter that no longer is able to hold a flame.",
+        "Behavior Identified": {},
+        "Definition": "",
+        "Reasoning": "",
+        "Time Stamp": ""
+    }
+]

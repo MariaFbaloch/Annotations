@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ns1="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(8).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(8).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasReward>social reward</ns1:hasReward>
+    <ns1:hasState>negative emotional state, irritation</ns1:hasState>
+    <ns1:hasUrl>https://www.tiktok.com/@serenesarina/video/6980844009195457797</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(34).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(34).mp4</ns1:hasFileName>
+    <ns1:hasPurpose>Opponent Process Theory</ns1:hasPurpose>
+    <ns1:hasSetting>NA</ns1:hasSetting>
+    <ns1:hasIntent>educational</ns1:hasIntent>
+    <ns1:hasDrugUsed>weed</ns1:hasDrugUsed>
+    <ns1:hasUrl>https://www.tiktok.com/@docamen/video/7317299812821454110</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(29).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(29).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasReinforcement>negative reinforcement, positive reinforcement</ns1:hasReinforcement>
+    <ns1:hasReinforcer>primary reinforcer</ns1:hasReinforcer>
+    <ns1:hasBehavior>relapse behavior(double check)</ns1:hasBehavior>
+    <ns1:hasUrl>https://www.tiktok.com/@amyzwrld/video/6987051807554014469</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(3).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(3).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug demonstration</ns1:hasIntent>
+    <ns1:hasBehavior>escalation behavior</ns1:hasBehavior>
+    <ns1:hasReward>social reward</ns1:hasReward>
+    <ns1:hasUrl>https://www.tiktok.com/@indacloudstv/video/7484933302286159135</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(12).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(12).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasDrug>weed</ns1:hasDrug>
+    <ns1:hasState>anxious</ns1:hasState>
+    <ns1:hasUrl>https://www.tiktok.com/@dave_mik/video/6951524182735867142</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(11).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(11).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug comparision</ns1:hasIntent>
+    <ns1:hasDrugName>weed</ns1:hasDrugName>
+    <ns1:hasState>calmness, higher intensity vs low intensity</ns1:hasState>
+    <ns1:hasUrl>https://www.tiktok.com/@herb_buddies2/video/7403750816554831134</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(36).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(36).mp4</ns1:hasFileName>
+    <ns1:hasIntent>humourous</ns1:hasIntent>
+    <ns1:hasDrugUsed>psychedelics</ns1:hasDrugUsed>
+    <ns1:hasUrl>https://www.tiktok.com/@realizedai/video/7237878815219780910</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(5).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(5).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasState>stressed, unwind by smoking</ns1:hasState>
+    <ns1:hasDrugName>weed</ns1:hasDrugName>
+    <ns1:hasUrl>https://www.tiktok.com/@tahtianasherdenn/video/7026510501681155375</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(32).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(32).mp4</ns1:hasFileName>
+    <ns1:hasPurpose>NA</ns1:hasPurpose>
+    <ns1:hasSetting>NA</ns1:hasSetting>
+    <ns1:hasIntent>needs to be discussed</ns1:hasIntent>
+    <ns1:hasDrugName>anxweed, alcohol</ns1:hasDrugName>
+    <ns1:hasUrl>https://www.tiktok.com/@alwaysgeekednturnt/video/7396123365284613406</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(10).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(10).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasBehavior>habitual nehavior</ns1:hasBehavior>
+    <ns1:hasReinforcement>positive reinforcement</ns1:hasReinforcement>
+    <ns1:hasUrl>https://www.tiktok.com/@trippintrevor/video/7243628367663107370</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(7).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(7).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasBehavior>sensation seeking behavior</ns1:hasBehavior>
+    <ns1:hasBehaviorPattern>goal-directed behavior</ns1:hasBehaviorPattern>
+    <ns1:hasUrl>https://www.tiktok.com/@trippintrevor/video/7009029789965110533</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(27).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(27).mp4</ns1:hasFileName>
+    <ns1:hasIntent>negative side effects</ns1:hasIntent>
+    <ns1:hasUrl>https://www.tiktok.com/@briannachristaa/video/7434932897162857771</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(39).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(39).mp4</ns1:hasFileName>
+    <ns1:hasBehaviorIdentified>NA</ns1:hasBehaviorIdentified>
+    <ns1:hasUrl>https://www.tiktok.com/@maloutthere/video/7208634070438399275</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(6).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(6).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug promotion</ns1:hasIntent>
+    <ns1:hasBehavior>drug seeking behavior</ns1:hasBehavior>
+    <ns1:hasReward>drug reward</ns1:hasReward>
+    <ns1:hasReinforcment>positive reinforcement</ns1:hasReinforcment>
+    <ns1:hasReinforcer>primary</ns1:hasReinforcer>
+    <ns1:hasOutcome>bad outcome</ns1:hasOutcome>
+    <ns1:hasUrl>https://www.tiktok.com/@kjirstenpatricia/video/7081739869973794090</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(40).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(40).mp4</ns1:hasFileName>
+    <ns1:hasBehaviorIdentified>NA</ns1:hasBehaviorIdentified>
+    <ns1:hasUrl>https://www.tiktok.com/@dukeynewaccount/video/7230348285670739227</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(25).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(25).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasDrugName>weed</ns1:hasDrugName>
+    <ns1:hasReinforcment>positive reinforcement</ns1:hasReinforcment>
+    <ns1:hasReinforcer>primary reinforcer(double check)</ns1:hasReinforcer>
+    <ns1:hasUrl>https://www.tiktok.com/@lilasianxjane/video/6879589020280687877</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(19).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(19).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasDrugName>weed</ns1:hasDrugName>
+    <ns1:hasAddiction>weed</ns1:hasAddiction>
+    <ns1:hasState>positive emotion</ns1:hasState>
+    <ns1:hasUrl>https://www.tiktok.com/@jaedengomezz/video/6929968273974889734</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(42).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(42).mp4</ns1:hasFileName>
+    <ns1:hasIntent>humurous</ns1:hasIntent>
+    <ns1:hasDrugName>cocaine</ns1:hasDrugName>
+    <ns1:hasUrl>https://www.tiktok.com/@majonesy0/video/7136779278481427754</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(38).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(38).mp4</ns1:hasFileName>
+    <ns1:hasBehaviorIdentified>NA</ns1:hasBehaviorIdentified>
+    <ns1:hasUrl>https://www.tiktok.com/@medazelli/video/7432085351616826666</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(14).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(14).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasBehavior>drug seeking behavior</ns1:hasBehavior>
+    <ns1:hasState>frustration</ns1:hasState>
+    <ns1:hasReinforcement>positive reinforcement</ns1:hasReinforcement>
+    <ns1:hasReinforcer>primary reinforcer</ns1:hasReinforcer>
+    <ns1:hasPunishment>positive punishment</ns1:hasPunishment>
+    <ns1:hasUrl>https://www.tiktok.com/@riziblelime/video/7382713524818136363</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(9).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(9).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasBehavior>escalation behavior, behavior acquisition</ns1:hasBehavior>
+    <ns1:hasBehaviorPattern>habit formation behavior</ns1:hasBehaviorPattern>
+    <ns1:hasReward>social reward</ns1:hasReward>
+    <ns1:hasReinforcement>negative reinforcement, positive reinforcement</ns1:hasReinforcement>
+    <ns1:hasReinforcer>primary reinforcer</ns1:hasReinforcer>
+    <ns1:hasUrl>https://www.tiktok.com/@slimesage/video/6975606488198810885</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(22).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(22).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasDrugName>weed</ns1:hasDrugName>
+    <ns1:hasReinforcement>negative reinforcement</ns1:hasReinforcement>
+    <ns1:hasReinforcer>primary reinforcer(double check)</ns1:hasReinforcer>
+    <ns1:hasUrl>https://www.tiktok.com/@_vanilaice_/video/7367399846938037550</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(28).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(28).mp4</ns1:hasFileName>
+    <ns1:hasBehaviorIdentified>NA</ns1:hasBehaviorIdentified>
+    <ns1:hasUrl>https://www.tiktok.com/@trippintrevor/video/7426187544791911711</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(35).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(35).mp4</ns1:hasFileName>
+    <ns1:hasBehaviorIdentified>NA</ns1:hasBehaviorIdentified>
+    <ns1:hasUrl>https://www.tiktok.com/@realizedai/video/7242015312143666478</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(43).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(43).mp4</ns1:hasFileName>
+    <ns1:hasIntent>educational</ns1:hasIntent>
+    <ns1:hasDrugName>cocaine</ns1:hasDrugName>
+    <ns1:hasPunishment>positive punishment</ns1:hasPunishment>
+    <ns1:hasBehaviorPattern>abstinence behavior</ns1:hasBehaviorPattern>
+    <ns1:hasUrl>https://www.tiktok.com/@dukeynewaccount/video/6937786228943244549</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(31).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(31).mp4</ns1:hasFileName>
+    <ns1:hasBehaviorIdentified>NA</ns1:hasBehaviorIdentified>
+    <ns1:hasUrl>https://www.tiktok.com/@kit.kat420bbyyy/video/7411236042851831070</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(1).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(1).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasStates>afraid , anxious , uncertain</ns1:hasStates>
+    <ns1:hasReward>social reward</ns1:hasReward>
+    <ns1:hasUrl>https://www.tiktok.com/@madmanchronicles/video/7502278358609186079</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(2).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(2).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug promotion</ns1:hasIntent>
+    <ns1:hasBehavior>escalation behavior</ns1:hasBehavior>
+    <ns1:hasReinforcement>positive reinforcement</ns1:hasReinforcement>
+    <ns1:hasReinforcer>primary</ns1:hasReinforcer>
+    <ns1:hasUrl>https://www.tiktok.com/@etheralbodies/video/7257927160885792046</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(17).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(17).mp4</ns1:hasFileName>
+    <ns1:hasIntent>positive side effects</ns1:hasIntent>
+    <ns1:hasDrugUse>weed</ns1:hasDrugUse>
+    <ns1:hasConditioning>classical conditioning</ns1:hasConditioning>
+    <ns1:hasReinforcer>primary reinforcer</ns1:hasReinforcer>
+    <ns1:hasUrl>https://www.tiktok.com/@jays_lil_mamas/video/6935556892945026310</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(15).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(15).mp4</ns1:hasFileName>
+    <ns1:hasIntent>unintended consequences</ns1:hasIntent>
+    <ns1:hasDrugName>weed</ns1:hasDrugName>
+    <ns1:hasReward>social reward, drug reward</ns1:hasReward>
+    <ns1:hasUrl>https://www.tiktok.com/@annedarambalack/video/6999672168044825861</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(16).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(16).mp4</ns1:hasFileName>
+    <ns1:hasIntent>negative side effects</ns1:hasIntent>
+    <ns1:hasDrugUse>weed</ns1:hasDrugUse>
+    <ns1:hasOutcome>penalty</ns1:hasOutcome>
+    <ns1:hasUrl>https://www.tiktok.com/@almightyy.champ/video/7387936814855703850</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(41).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(41).mp4</ns1:hasFileName>
+    <ns1:hasIntent>humurous</ns1:hasIntent>
+    <ns1:hasDrugName>cocaine</ns1:hasDrugName>
+    <ns1:hasCue>drug paraphemalia</ns1:hasCue>
+    <ns1:hasUrl>https://www.tiktok.com/@colbieloudonx/video/7119029271208758533</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(13).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(13).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasBehvaior>habitual behavior</ns1:hasBehvaior>
+    <ns1:hasReward>social reward</ns1:hasReward>
+    <ns1:hasUrl>https://www.tiktok.com/@trippintrevor/video/7360851709607824686</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(18).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(18).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug abstinence</ns1:hasIntent>
+    <ns1:hasOutcome>withdrawal</ns1:hasOutcome>
+    <ns1:hasReinforcement>negative reinforcement</ns1:hasReinforcement>
+    <ns1:hasUrl>https://www.tiktok.com/@richgaangg/video/7072568178198547754</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(23).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(23).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasDrugName>weed</ns1:hasDrugName>
+    <ns1:hasBehaviorType>avoidance behavior</ns1:hasBehaviorType>
+    <ns1:hasPunishment>positive punishment, negative punishment</ns1:hasPunishment>
+    <ns1:hasUrl>https://www.tiktok.com/@r4g_do11/video/7430700137669725471</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(24).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(24).mp4</ns1:hasFileName>
+    <ns1:hasBehaviorIdentified>NA</ns1:hasBehaviorIdentified>
+    <ns1:hasUrl>https://www.tiktok.com/@akchron1clez/video/7434261757205531935</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(20).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(20).mp4</ns1:hasFileName>
+    <ns1:hasBehaviorIdentified>NA</ns1:hasBehaviorIdentified>
+    <ns1:hasUrl>https://www.tiktok.com/@kit.kat420bbyyy/video/7437235995575209246</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(30).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(30).mp4</ns1:hasFileName>
+    <ns1:hasBehaviorIdentified>NA</ns1:hasBehaviorIdentified>
+    <ns1:hasUrl>https://www.tiktok.com/@pvtinkiwinki420/video/7188312879815200005</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(21).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(21).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasState>frustration</ns1:hasState>
+    <ns1:hasUrl>https://www.tiktok.com/@twinklet777/video/7394773081220238635</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(26).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(26).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasDrugName>weed</ns1:hasDrugName>
+    <ns1:hasReinforcement>negative reinforcement</ns1:hasReinforcement>
+    <ns1:hasReinforcer>primary reinforcer</ns1:hasReinforcer>
+    <ns1:hasUrl>https://www.tiktok.com/@rensmokes/video/7105109947456736558</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(4).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(4).mp4</ns1:hasFileName>
+    <ns1:hasIntent>drug-related</ns1:hasIntent>
+    <ns1:hasBehavior>drug seeking behavior</ns1:hasBehavior>
+    <ns1:hasReward>social reward</ns1:hasReward>
+    <ns1:hasDrugName>Tetrahydrocannabinol</ns1:hasDrugName>
+    <ns1:hasUrl>https://www.tiktok.com/@dnibootwt/video/7495451822082018602</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(33).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(33).mp4</ns1:hasFileName>
+    <ns1:hasPurpose>NA</ns1:hasPurpose>
+    <ns1:hasSetting>home</ns1:hasSetting>
+    <ns1:hasIntent>humurous</ns1:hasIntent>
+    <ns1:hasState>anxiety</ns1:hasState>
+    <ns1:hasUrl>https://www.tiktok.com/@stelluhb/video/7309999760990031146</ns1:hasUrl>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#Download(37).mp4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/maria/ontologies/2025/0/bpo#ObservedEvent"/>
+    <ns1:hasFileName>Download(37).mp4</ns1:hasFileName>
+    <ns1:hasBehaviorIdentified>NA</ns1:hasBehaviorIdentified>
+    <ns1:hasUrl>https://www.tiktok.com/@top_highlighted_moments/video/7139808262052023598</ns1:hasUrl>
+  </rdf:Description>
+</rdf:RDF>

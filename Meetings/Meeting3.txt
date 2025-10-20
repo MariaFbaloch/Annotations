@@ -1,0 +1,1746 @@
+[Maria Baloch] 14:02:10
+Hi, Kenzie, how are you?
+
+[Kenzie Liby] 14:02:10
+Hello, I'm good, how are you guys?
+
+[Luke Watson] 14:02:10
+Doing good.
+
+[Kenzie Liby] 14:02:10
+Good.
+
+[Maria Baloch] 14:02:22
+Yeah. So yeah, sensation-seeking is more of a personality trait.
+
+[Patrick M. Hancock] 14:02:28
+Yep. That is how the literature trends to treat it, so I don't know that I want to put it here.
+
+[Maria Baloch] 14:02:30
+Um. Aren't we taking sensation-seeking as a behavior.
+
+[Maria Baloch] 14:02:46
+Type. I think, uh, in some of the annotations that we did previously.
+
+[Maria Baloch] 14:02:51
+Kenzie mentioned. It as a behavior type.
+
+[Kenzie Liby] 14:02:57
+I did… yes, go ahead, Patrick.
+
+[Patrick M. Hancock] 14:02:57
+Yeah. No, I know, I agree, like, I initially thought that we could use the same word for… you know, a type of behavior, right? It's not really what the literature tends to call it, so maybe… Is there a synonym?
+
+[Patrick M. Hancock] 14:03:13
+That doesn't have… Does that make sense? Like, there might be a synonym we could use.
+
+[Patrick M. Hancock] 14:03:18
+Did Kenzie just drop out? Oh, no, you're just doing it.
+
+[Kenzie Liby] 14:03:21
+No, I'm here.
+
+[Patrick M. Hancock] 14:03:27
+If I look at the, actually, the knowledge graph already. There are some… One second.
+
+[Patrick M. Hancock] 14:04:06
+Yeah, maybe…
+
+[Patrick M. Hancock] 14:04:12
+It's already kind of under goal-oriented behavior, right? It's a specific type.
+
+[Patrick M. Hancock] 14:04:20
+But…
+
+[Luke Watson] 14:04:26
+Yeah, I'm not really sure what other term would kind of fit with the… I was thinking maybe exploration, but that already has a… different sort of definition.
+
+[Patrick M. Hancock] 14:04:30
+Mm-mm.
+
+[Patrick M. Hancock] 14:04:37
+You know…
+
+[Kenzie Liby] 14:04:39
+What about risk-taking or thrill-seeking? Novelty-seeking?
+
+[Patrick M. Hancock] 14:04:44
+Those? Those actually, um… Okay, so the first two, I think those are… they came up a lot, too.
+
+[Patrick M. Hancock] 14:04:52
+Um, and they kind of have, I think, the similar problem where.
+
+[Kenzie Liby] 14:04:53
+Yeah, that sounds good.
+
+[Patrick M. Hancock] 14:04:57
+Mostly the literature talks about it in terms of, like. Personality traits, so some people are… more prone to seek risk.
+
+[Patrick M. Hancock] 14:05:07
+Thrill. The third one… That's actually really interesting, because… of, uh, habituation.
+
+[Patrick M. Hancock] 14:05:18
+Which we have elsewhere on the diagram, under, like, non-associative learning, right? So… If you have habituated to something like a drug, then you might seek more novel drugs.
+
+[Luke Watson] 14:06:06
+I know Chip mentions that example of… like, the dips with the multiple layers.
+
+[Luke Watson] 14:06:06
+Where it's like, people don't really like the same thing over and over, so they like to switch it up.
+
+[Patrick M. Hancock] 14:06:06
+Oh, yeah.
+
+[Luke Watson] 14:06:06
+Every now and then.
+
+[Maria Baloch] 14:06:06
+Hello.
+
+[Luke Watson] 14:06:06
+Hello?
+
+[Patrick M. Hancock] 14:06:06
+Hello. I like novelty, actually, because it also… I know the funders multiple times have talked about, like, the polydrug epidemic.
+
+[Patrick M. Hancock] 14:06:06
+So it is kind of, like, people… aren't necessarily saying… or wanting to use only one kind.
+
+[Patrick M. Hancock] 14:06:15
+It's a little off track. Maria, what do you think? If… If I feel that this word isn't really, like.
+
+[Maria Baloch] 14:06:25
+Patrick, I actually got disconnected. Yeah. Can you repeat again?
+
+[Patrick M. Hancock] 14:06:26
+Being… Oh, sorry.
+
+[Patrick M. Hancock] 14:06:32
+Um, how much did you hear?
+
+[Maria Baloch] 14:06:37
+I think you were talking about habituation, when one gets habituated, then they want more of a drug, or something like this.
+
+[Patrick M. Hancock] 14:06:45
+Yeah, okay, so basically, um… with repeated exposures to a stimulus, which in this case would be, you know, certain drugs.
+
+[Patrick M. Hancock] 14:06:53
+Um, you tend to have less of a… physiological response. Uh, that's habituation.
+
+[Patrick M. Hancock] 14:07:00
+So, in this case, like, yeah, if you have somebody that is using the same drug over and over, you might have.
+
+[Patrick M. Hancock] 14:07:06
+Situation where they seek out different kinds of drugs. To have more novel experiences.
+
+[Patrick M. Hancock] 14:07:13
+Um, so I think this idea of novelty is maybe something we need to capture.
+
+[Patrick M. Hancock] 14:07:18
+In the knowledge graph. In terms of, like, what is sensation-seeking.
+
+[Patrick M. Hancock] 14:07:23
+Do you think that it's okay for us to use it.
+
+[Patrick M. Hancock] 14:07:27
+To use that phrase to describe a type of behavior. Even though I don't tend to see it that way in the literature.
+
+[Maria Baloch] 14:07:37
+If it's not in the literature, so I would say we should not use it.
+
+[Patrick M. Hancock] 14:07:42
+Okay.
+
+[Maria Baloch] 14:07:43
+Yeah. Because we want, in ontology, what we seek for is.
+
+[Maria Baloch] 14:07:50
+Consistency. Yeah.
+
+[Patrick M. Hancock] 14:07:53
+Gotcha. Because I think that we can kind of… speak to the idea of sensation-seeking.
+
+[Patrick M. Hancock] 14:08:00
+Already with what we have, right? So we have things like goal-oriented behavior as a type of behavior.
+
+[Patrick M. Hancock] 14:08:07
+Um, and then the goal, of course, is some kind of reward.
+
+[Patrick M. Hancock] 14:08:11
+And we break down rewards. And outcomes and all those things, so it's kind of like… we maybe don't need that specific word.
+
+[Patrick M. Hancock] 14:08:21
+Do you guys agree?
+
+[Patrick M. Hancock] 14:08:26
+Okay.
+
+[Luke Watson] 14:08:27
+Yeah, I think so. And maybe there's a way, um… to explore some different, I don't know, shapes of the relationships between, like.
+
+[Luke Watson] 14:08:46
+Novelty moderating. The value of, like, rewards.
+
+[Patrick M. Hancock] 14:08:46
+Yeah, definitely. Here, let me look at the… knowledge graph already.
+
+[Patrick M. Hancock] 14:08:47
+Because novelty is… a property… of a stimulus.
+
+[Patrick M. Hancock] 14:08:55
+Well… Yeah.
+
+[Luke Watson] 14:08:55
+How many times you've encountered it yet.
+
+[Patrick M. Hancock] 14:09:12
+The other thing I had in my notes from last time.
+
+[Patrick M. Hancock] 14:09:15
+Was the idea of, like. Irritation and frustration.
+
+[Patrick M. Hancock] 14:09:19
+And I couldn't find a lot on irritation. So I'm happy to leave that one off. Frustration, though, there seems to be quite a bit.
+
+[Patrick M. Hancock] 14:09:27
+Um, the way that they define it. I mean, there's two ways. One is just saying.
+
+[Patrick M. Hancock] 14:09:34
+The feeling of, like, being thwarted from whatever you're trying to do.
+
+[Patrick M. Hancock] 14:09:38
+Uh, the more behaviorist way of defining it is. Unexpected, like, loss of reinforcement.
+
+[Patrick M. Hancock] 14:09:45
+So, extinction bursts, things like that. I'm waiting on an interlibrary loan.
+
+[Patrick M. Hancock] 14:09:52
+For a paper on that, to read it more, but I think frustration for sure belongs.
+
+[Patrick M. Hancock] 14:09:58
+Um, and it's really relevant to drug use, at least, because.
+
+[Patrick M. Hancock] 14:10:03
+Uh… it can, like, kind of impair treatment, where… If you're teaching people.
+
+[Patrick M. Hancock] 14:10:09
+Coping skills or different ways… Of, like, not using drugs.
+
+[Patrick M. Hancock] 14:10:14
+And they suffer some kind of loss, so, like. Losing their job, or getting divorced.
+
+[Patrick M. Hancock] 14:10:19
+That is when you tend to see them. Be frustrated, because what they were trying to do is no longer going to happen.
+
+[Patrick M. Hancock] 14:10:26
+Or they have to rebuild their life. Yeah, so frustration.
+
+[Maria Baloch] 14:10:30
+Okay, so frustration. In which category would you put frustration in? In state?
+
+[Patrick M. Hancock] 14:10:36
+Yeah, I would put it in-state. Uh, alongside all the other things that we have for, like, emotions, so… uh, anxiety, distress.
+
+[Maria Baloch] 14:10:42
+Yeah. No. Okay.
+
+[Patrick M. Hancock] 14:10:45
+Things like that. Um, and that is all I have.
+
+[Patrick M. Hancock] 14:10:52
+For notes from last time.
+
+[Maria Baloch] 14:10:55
+Okay, and I think we agreed upon the word acquisition. For changing behaviors, is it fine?
+
+[Patrick M. Hancock] 14:11:04
+Um… Ooh… Let's think about that. So… Acquisition is… In layman's terms, acquisition is kind of synonymous with learning?
+
+[Patrick M. Hancock] 14:11:25
+So… Hmm…
+
+[Maria Baloch] 14:11:31
+Do we have this term in psychology, in behavior science?
+
+[Patrick M. Hancock] 14:11:38
+Which term? Acquisition? Yeah, so acquisition, uh… refers to, like, the process of… I guess, building an association between stimuli, which is kind of the same as learning.
+
+[Maria Baloch] 14:11:39
+Yeah, acquisition behavior.
+
+[Patrick M. Hancock] 14:11:54
+Usually is actually… used to refer to, like, a certain part of a learning curve.
+
+[Maria Baloch] 14:12:02
+Yeah. It says behavior acquisition refers to the initial stage of learning.
+
+[Patrick M. Hancock] 14:12:03
+So…
+
+[Maria Baloch] 14:12:07
+We're a new behavioral response established, or…
+
+[Luke Watson] 14:12:21
+Of a relationship. But I think it differs from, like.
+
+[Patrick M. Hancock] 14:12:21
+Yeah.
+
+[Luke Watson] 14:12:21
+Yeah, that's why I think of, like, kind of the establishment.
+
+[Maria Baloch] 14:12:22
+Learned. Hello?
+
+[Luke Watson] 14:12:22
+Learning as, like, a broader term, because…
+
+[Luke Watson] 14:12:26
+Think of, uh, learning as, like, you can learn an extinction relationship, you know?
+
+[Patrick M. Hancock] 14:12:26
+Yeah.
+
+[Patrick M. Hancock] 14:12:34
+Or can you? We won't go there. Um, let me think… Because, honestly, once again, we might have this… already kind of in the ontology.
+
+[Luke Watson] 14:12:36
+Or kidding you?
+
+[Patrick M. Hancock] 14:12:49
+If I look at, like, types of behavior… Under that category.
+
+[Maria Baloch] 14:12:54
+What? Which, which term? No, we don't have that.
+
+[Patrick M. Hancock] 14:12:57
+Acquisition? But we might have something that kind of already covers it.
+
+[Maria Baloch] 14:13:03
+Okay.
+
+[Patrick M. Hancock] 14:13:05
+Um…
+
+[Patrick M. Hancock] 14:13:14
+Okay. Yeah, I don't think… In some ways, maybe escalation behavior kind of gets there, but no, I think Luke is right. Acquisition is… unique.
+
+[Maria Baloch] 14:13:31
+Yeah, when I'm opening on acquisition Behavior. It is also showing me classical conditioning.
+
+[Patrick M. Hancock] 14:13:38
+Mm-hmm.
+
+[Maria Baloch] 14:13:39
+I don't know what is the relationship. Or maybe acquisition is part of classical conditioning or what?
+
+[Maria Baloch] 14:13:47
+But it is also showing me classical conditioning. Is there any relationship between them?
+
+[Patrick M. Hancock] 14:14:04
+I'm gonna try, uh, to, like, diet… draw a diagram. Hopefully it'll show up on Zoom.
+
+[Maria Baloch] 14:14:04
+Any connection?
+
+[Patrick M. Hancock] 14:14:07
+So, I mean, I think… I'm learning of any kind will go through acquisition.
+
+[Patrick M. Hancock] 14:14:16
+Um, so it will come up with classical conditioning, but it will also come up with operant conditioning.
+
+[Patrick M. Hancock] 14:14:21
+Um, and all the weird combinations of them. I'm gonna try and do, like, a little diagram on a note. It's a notebook paper, and I don't know if it's gonna work.
+
+[Maria Baloch] 14:14:26
+No.
+
+[Maria Baloch] 14:14:51
+Or if you can draw it on whiteboard. On Zoom?
+
+[Patrick M. Hancock] 14:14:55
+Ooh, is there one on… I didn't know that. Okay, hang on.
+
+[Patrick M. Hancock] 14:14:59
+Ooh, who knew?
+
+[Maria Baloch] 14:15:05
+You can go to More.
+
+[Patrick M. Hancock] 14:15:09
+Um…
+
+[Maria Baloch] 14:15:12
+More than whitewall.
+
+[Patrick M. Hancock] 14:15:14
+It's saying I have to sign in… I don't know. Okay.
+
+[Maria Baloch] 14:15:21
+Wait, maybe I have to give in… okay, all participate.
+
+[Maria Baloch] 14:15:34
+I'm gonna move the audio files.
+
+[Patrick M. Hancock] 14:15:34
+Wait.
+
+[Patrick M. Hancock] 14:15:46
+Yeah, it's not letting me use it for some reason. Okay.
+
+[Maria Baloch] 14:15:49
+I think now it would… I have allowed you.
+
+[Luke Watson] 14:16:09
+We can all come on here?
+
+[Patrick M. Hancock] 14:16:11
+Yeah, I am really struggling.
+
+[Patrick M. Hancock] 14:16:18
+Oh, man.
+
+[Patrick M. Hancock] 14:17:47
+Okay. Luke, feel free to add things, if you want. But, um, basically… Oops. This is… the typical, like, fear conditioning.
+
+[Patrick M. Hancock] 14:18:02
+Paradigm, right? So, you play a tone, and then the rat gets a shock.
+
+[Patrick M. Hancock] 14:18:07
+And… If you do that with enough pairings, they're going to do the conditioned response of freezing.
+
+[Patrick M. Hancock] 14:18:15
+To the tone. Um… So, here we've got, like, the trial, like, 1, 2, 3, 4, however many, and then, like, the number of times… Uh, they did the… freezing response. Actually, this should probably be, like, block or something, but it's fine.
+
+[Patrick M. Hancock] 14:18:32
+So, like, this part right here… can I change colors? I don't know how to do that. Okay.
+
+[Maria Baloch] 14:18:40
+Yeah, there is. This one.
+
+[Luke Watson] 14:18:42
+The little black square, I think.
+
+[Patrick M. Hancock] 14:18:45
+Oh, okay. Okay, this part right here is what we would call, like, acquisition, right? They… start to do the conditioned responses the more and more you're pairing.
+
+[Patrick M. Hancock] 14:18:57
+The tone and the shock together. But it's not until, like, here… where we get to steady-state behavior.
+
+[Patrick M. Hancock] 14:19:06
+And so this is what we would call asymptote, or steady state, or… There's another word for it, I can't remember right now.
+
+[Patrick M. Hancock] 14:19:14
+Um, but this is, like, this is the most that they could possibly learn it.
+
+[Maria Baloch] 14:19:18
+Okay.
+
+[Patrick M. Hancock] 14:19:18
+Um, and that can be different between individual animals or people.
+
+[Patrick M. Hancock] 14:19:23
+And then this dashed line here, like, maybe that's where you would start extinction.
+
+[Patrick M. Hancock] 14:19:27
+So, if there is no longer a shock that comes after the tone.
+
+[Patrick M. Hancock] 14:19:32
+Then they'll stop doing the conditioned response. So this is acquisition.
+
+[Maria Baloch] 14:19:44
+I'll take a screenshot of it.
+
+[Patrick M. Hancock] 14:20:23
+Okay, I don't know why that's not…
+
+[Patrick M. Hancock] 14:20:33
+Ugh, it's fine. We know. Okay. Oh, I was just trying to… wait, what are these arrows?
+
+[Maria Baloch] 14:20:35
+What do you want to do?
+
+[Patrick M. Hancock] 14:20:41
+Oh, no.
+
+[Maria Baloch] 14:20:45
+That's fine.
+
+[Patrick M. Hancock] 14:20:47
+Okay, there we go. It's beautiful. So, the issue that we're coming up against is that, like.
+
+[Patrick M. Hancock] 14:20:57
+Where… what… what is learning? In a general sense, versus, like, a technical sense.
+
+[Patrick M. Hancock] 14:21:01
+This part, this acquisition, where… they're not consistently doing the behavior, they don't necessarily… 100% of the time do the conditioned response, or… the instrumental response for… uh, operant conditioning.
+
+[Patrick M. Hancock] 14:21:18
+That's acquisition. You could call that learning. Whereas, like, up here, that is, like.
+
+[Patrick M. Hancock] 14:21:24
+Their maximum amount of, like, responses they could make, whether that's conditioned responses or instrumental responses, what have you.
+
+[Patrick M. Hancock] 14:21:31
+And that is, like, learned. Versus learning, I guess?
+
+[Maria Baloch] 14:21:36
+Okay. Okay.
+
+[Patrick M. Hancock] 14:21:38
+So, acquisition in the context of, like, substance use is going to be… someone's, like, first initial experiences.
+
+[Patrick M. Hancock] 14:21:46
+Where it's like, oh, yeah, I do feel good, or I do have fun when I take this drug.
+
+[Maria Baloch] 14:21:55
+Okay, so what do you think, um… Under which category should we put this?
+
+[Maria Baloch] 14:22:02
+Acquisition domain.
+
+[Patrick M. Hancock] 14:22:05
+Um…
+
+[Patrick M. Hancock] 14:22:12
+Let's put it under… conditioning.
+
+[Maria Baloch] 14:22:18
+Okay. And what should be the relationship between conditioning and acquisition?
+
+[Patrick M. Hancock] 14:22:25
+Um… Maybe, like… Acquisition is… an aspect of conditioning?
+
+[Maria Baloch] 14:22:39
+Okay. There's whatever information I'm getting right now.
+
+[Maria Baloch] 14:22:45
+We are going to then… I'm going to transform it into the ontology design, and then we are going to discuss with, uh.
+
+[Maria Baloch] 14:22:51
+Um. Doctor, I think, uh, who's your, uh… Supervisor now? I just forgot his name. And now it's not Dr. Young.
+
+[Patrick M. Hancock] 14:23:00
+Oh, uh… a chip. Chip is my advisor now, yeah.
+
+[Maria Baloch] 14:23:04
+Gotcha. So we will discuss with them. So right now, I'm just writing my notes, and I'll update the ontology design as well.
+
+[Patrick M. Hancock] 14:23:18
+No, that sounds good. Um, so in that case, I do want to ask about… If we have acquisition, should we have these things?
+
+[Patrick M. Hancock] 14:23:27
+As well. I don't know that we'd really be able to… This is something I think people would talk about a lot, right?
+
+[Patrick M. Hancock] 14:23:36
+I mean, I think we've already seen stuff like this where people talk about their early experiences with the drug.
+
+[Patrick M. Hancock] 14:23:42
+In a TikTok. These things, I'm not so sure. This… you might see people talk about in the context of, like.
+
+[Patrick M. Hancock] 14:23:48
+Treatment?
+
+[Maria Baloch] 14:24:01
+Well, what I'm going to do… I'm still going to take these terms.
+
+[Maria Baloch] 14:24:10
+Um, I'm not sure if we are, uh, sure about the relationship.
+
+[Maria Baloch] 14:24:14
+Or under which category they belong to, but we are going to discuss it with Dr. Chip.
+
+[Patrick M. Hancock] 14:24:19
+Okay. I mean, all of these would be an aspect of, like, conditioning, I guess.
+
+[Maria Baloch] 14:24:21
+Yep. Okay, okay.
+
+[Patrick M. Hancock] 14:24:26
+So they can share that.
+
+[Luke Watson] 14:24:38
+Maybe not have, uh, extinction? On there.
+
+[Patrick M. Hancock] 14:24:42
+Um… I don't think we… do…
+
+[Luke Watson] 14:24:46
+So I feel like it'd be… When I was looking at the, um… Like, reading a little bit about the frustration.
+
+[Luke Watson] 14:24:56
+Uh, before this meeting. I saw a lot of things that were kind of similar to Extinction, called, like, non-rewards.
+
+[Luke Watson] 14:25:03
+I don't know if you saw that, like, frustrated non-rewards, so, like, getting less than you expected, not, like, complete absence.
+
+[Luke Watson] 14:25:11
+Of what you expected? Um, I was wondering if that was… could fit anywhere.
+
+[Luke Watson] 14:25:17
+The, uh… ontology, because I feel like there's some videos kind of talking about that, where it's like.
+
+[Luke Watson] 14:25:23
+You gotta take more and more, cause… the experience with the same dose is not as rewarding as it… was before.
+
+[Patrick M. Hancock] 14:25:32
+Right. Yeah, so there's… So now we have tolerance on here already.
+
+[Luke Watson] 14:25:33
+That causes frustration.
+
+[Patrick M. Hancock] 14:25:41
+So we just need to kind of link that node with frustration, I guess.
+
+[Patrick M. Hancock] 14:25:46
+Um… Is it extinction?
+
+[Patrick M. Hancock] 14:25:54
+Hmm… This change… er, this lowering the magnitude?
+
+[Patrick M. Hancock] 14:26:00
+Extinction?
+
+[Luke Watson] 14:26:02
+That's what I was wondering. I had no clue. It sounded a lot like Extinction, like, they kind of behaved the same with, like, the kind of… bursting or whatever, and some people, and… Change in response.
+
+[Luke Watson] 14:26:14
+Frequency, our duration, our type.
+
+[Patrick M. Hancock] 14:26:19
+Yeah, I think it would be Extinction, because, like. If you think about, like, that… behavioral economic stuff, right?
+
+[Patrick M. Hancock] 14:26:28
+Or response deprivation, they start… If it's… actually, even devaluation, right? If it's no longer worth it.
+
+[Patrick M. Hancock] 14:26:36
+Even if you can still get reinforced. You'll stop responding after a certain point. It's like, I'm not pressing the lever 500 times to get.
+
+[Patrick M. Hancock] 14:26:45
+One food pellet. Okay, yeah.
+
+[Luke Watson] 14:26:47
+Yeah.
+
+[Maria Baloch] 14:26:51
+So, can I say extension? Extension? Results, frustration?
+
+[Patrick M. Hancock] 14:27:00
+Yeah. For sure.
+
+[Luke Watson] 14:27:01
+Yeah.
+
+[Maria Baloch] 14:27:02
+Okay.
+
+[Patrick M. Hancock] 14:27:04
+I mean, not 100% of the time, I wouldn't say that, but I think… you know, that's okay right now for this ontology, right?
+
+[Patrick M. Hancock] 14:27:15
+We'll get too into the weeds otherwise.
+
+[Maria Baloch] 14:27:16
+Okay.
+
+[Maria Baloch] 14:27:21
+All right. I think now we should jump on our annotations videos.
+
+[Patrick M. Hancock] 14:27:29
+Yep.
+
+[Maria Baloch] 14:27:30
+Yeah, I'll share my video, or my screen.
+
+[Maria Baloch] 14:27:49
+We did 9.
+
+[Maria Baloch] 14:27:56
+Or would you tend to? I've seen this guy.
+
+[Maria Baloch] 14:28:03
+Let's see…
+
+[Maria Baloch] 14:28:07
+I'ma grow up and be an asteroid.
+
+[Maria Baloch] 14:28:09
+Have you seen this? Okay, let's go.
+
+[Patrick M. Hancock] 14:28:11
+I haven't seen it.
+
+[Maria Baloch] 14:28:20
+I'll grow up and be a astronaut. I'm not Mexican Radio.
+
+[Patrick M. Hancock] 14:28:29
+Okay. That's a weird one. Um… Yeah, I mean, we're seeing someone choosing to.
+
+[Maria Baloch] 14:28:32
+Yeah.
+
+[Patrick M. Hancock] 14:28:43
+Use drugs instead of doing something that would. Technically be, like, the right and responsible things to do?
+
+[Patrick M. Hancock] 14:28:50
+But then not suffering a penalty regardless? Yeah.
+
+[Kenzie Liby] 14:28:56
+And actually being reinforced by it, right?
+
+[Maria Baloch] 14:29:06
+Any other thoughts? I'll just go through it again.
+
+[Maria Baloch] 14:29:12
+I would grow up and be a astronaut. I'm not Mexican Radio.
+
+[Patrick M. Hancock] 14:29:21
+Yeah, I mean, habitual behavior. Doing it every morning.
+
+[Luke Watson] 14:29:28
+At a certain time. Poor school.
+
+[Patrick M. Hancock] 14:29:41
+I don't know. I don't know that I have much more to say about this one.
+
+[Patrick M. Hancock] 14:29:47
+Any other thoughts? This one seems pretty straightforward.
+
+[Luke Watson] 14:29:53
+Yeah, I don't think so.
+
+[Maria Baloch] 14:29:56
+Okay.
+
+[Maria Baloch] 14:30:24
+I think, uh, we were not able to see it properly, right?
+
+[Patrick M. Hancock] 14:30:26
+Yeah, I wasn't able to see. I think I've seen this one before, though.
+
+[Maria Baloch] 14:30:29
+Yeah. Yeah, we have seen it before, but I'll be late again.
+
+[Patrick M. Hancock] 14:30:33
+Yeah.
+
+[Maria Baloch] 14:30:43
+Oh, wow!
+
+[Maria Baloch] 14:30:45
+Okay, what are these? This is one… kind of clouds? What is it? And the other one is weed.
+
+[Maria Baloch] 14:30:52
+Right? I don't know.
+
+[Patrick M. Hancock] 14:30:53
+Yeah, no, this came up before, and I don't think I was sure. It's different types of marijuana, I'm pretty sure.
+
+[Patrick M. Hancock] 14:31:00
+But I don't know which ones.
+
+[Luke Watson] 14:31:03
+I think the… First one is, like, getting together all his materials, looks like he's talking about smoking, and then the second one is, uh… like, dabs. She's like, kind of like that… high concentration, like, wax.
+
+[Luke Watson] 14:31:19
+Sort of stuff. It's just a little bit more intense. Is the way people describe it, it's like… you know, really high concentrations, and… Not for the… I don't know.
+
+[Luke Watson] 14:31:34
+Pain of heart.
+
+[Maria Baloch] 14:31:39
+I didn't even understand the caption. Can you… can you guys explain this?
+
+[Maria Baloch] 14:31:43
+Yeah.
+
+[Luke Watson] 14:31:45
+So it's like, people who smoke, I believe that's what that emoji is for.
+
+[Luke Watson] 14:31:50
+Flour, which is, like, weed. And then the little plant emoji.
+
+[Luke Watson] 14:31:56
+Then the next caption, I can't remember what it is, versus, like, people who dab, and then, like, honey.
+
+[Luke Watson] 14:32:03
+That's what it kind of looks like, it's like a waxy kind of substance.
+
+[Maria Baloch] 14:32:09
+Okay, let's have a look. So one of the person… That middle one comes in.
+
+[Maria Baloch] 14:32:19
+Okay.
+
+[Luke Watson] 14:32:20
+You know, people who smoke dab. It's like they're saying it's… they're both, like, inhaled.
+
+[Luke Watson] 14:32:27
+Um, but one is the dab. It's a much higher concentration.
+
+[Luke Watson] 14:32:33
+Thc at the active truck.
+
+[Maria Baloch] 14:32:38
+Okay. So… There's a comparison of… different, uh, drugs in this… video, right? That's what…
+
+[Kenzie Liby] 14:32:52
+I also think it's a comparison of different. People and their preferences.
+
+[Kenzie Liby] 14:32:59
+Um, saying, like, the person who prefers. Um, to smoking the person in the yellow is calmer, they're kind of organized, because he's, like, cleaning his things up. Um, and then the person who.
+
+[Kenzie Liby] 14:33:14
+Prefers the wax. Um, it's probably, like, higher intensity, more of, like, a… crazy person.
+
+[Kenzie Liby] 14:33:26
+When it comes to, like, their behaviors. Probably, like, less chill.
+
+[Patrick M. Hancock] 14:33:30
+Do you think we can say, like… oh, sorry, go ahead.
+
+[Kenzie Liby] 14:33:33
+No, I'm done, sorry.
+
+[Patrick M. Hancock] 14:33:35
+Would it be reasonable to say that they have, like, different goals?
+
+[Kenzie Liby] 14:33:40
+I think so. One seeking, um… like, a medium-low intensity, and one thinking.
+
+[Patrick M. Hancock] 14:33:42
+Yeah.
+
+[Luke Watson] 14:33:42
+Yeah.
+
+[Kenzie Liby] 14:33:48
+A higher intensity.
+
+[Patrick M. Hancock] 14:33:49
+Yeah, it's like that… I think it was one of the first ones we watched a couple weeks ago, where.
+
+[Patrick M. Hancock] 14:33:54
+You've got one person that's just trying to relax. Or feel calm, and then the other person wants to party.
+
+[Kenzie Liby] 14:34:03
+Right, yeah, I remember that one.
+
+[Maria Baloch] 14:34:13
+So we can just… what I find out the terms and entities are the… the state?
+
+[Maria Baloch] 14:34:20
+Which is low and high intensity. And then we also have drug, um… drug use as a setting.
+
+[Maria Baloch] 14:34:29
+And the category that I would. We… we decided to give it.
+
+[Maria Baloch] 14:34:36
+Was comparison between people. Or no drugs.
+
+[Patrick M. Hancock] 14:34:43
+Um, so this one's actually got me thinking, when we look at our terms for state and all these different emotions.
+
+[Patrick M. Hancock] 14:34:49
+We don't have… any of the, like, positive emotions here.
+
+[Patrick M. Hancock] 14:34:58
+Which I hadn't considered. Yeah. Oh, I guess we have excitement.
+
+[Maria Baloch] 14:34:59
+We are in TS.
+
+[Patrick M. Hancock] 14:35:04
+But we don't have, like… calmness, or… anything like that. Should we have that?
+
+[Kenzie Liby] 14:35:14
+I definitely think so, because there is definitely an argument to be made that.
+
+[Kenzie Liby] 14:35:18
+Some people choose to use drugs to. Like, escape, um, certain emotions and feel those more positive things.
+
+[Patrick M. Hancock] 14:35:27
+Right. Yeah, and we're definitely seeing that with TikToks, so… what we call it? Calmness?
+
+[Kenzie Liby] 14:35:28
+Right.
+
+[Maria Baloch] 14:35:34
+Also, with… sorry. Yeah, I was saying that also we… we will… we are evaluating our ontology based on these annotations that we will provide.
+
+[Patrick M. Hancock] 14:35:36
+Sorry, go ahead.
+
+[Maria Baloch] 14:35:46
+If you're missing out something, we will add on. No.
+
+[Patrick M. Hancock] 14:35:46
+Okay. Okay.
+
+[Luke Watson] 14:35:52
+I feel like it might be… a GRE word, but serenity?
+
+[Patrick M. Hancock] 14:35:58
+Ooh, serenity. Yeah.
+
+[Luke Watson] 14:35:58
+I feel like it's somewhere like this safe. A state of calmness.
+
+[Luke Watson] 14:36:04
+It isn't calm, also, Steve.
+
+[Kenzie Liby] 14:36:04
+About, like… Yeah, or… Contentness?
+
+[Patrick M. Hancock] 14:36:06
+I think so, but…
+
+[Patrick M. Hancock] 14:36:11
+Content. Ooh, this kind of gets back to what we talked about, I think, last week, or maybe 2 weeks ago, with.
+
+[Patrick M. Hancock] 14:36:20
+Personal fulfillment.
+
+[Kenzie Liby] 14:36:34
+What about, like…
+
+[Patrick M. Hancock] 14:36:34
+Yeah, I mean, I think we can… we can move on to the next TikTok, but yeah, I think we kind of… hit on something we're missing, which is that.
+
+[Patrick M. Hancock] 14:36:35
+Most of the literature is going to be focusing on, like, the negative aspects of drugs.
+
+[Patrick M. Hancock] 14:36:39
+But a lot of these videos are gonna be, like. They're fun, they make you feel calm, they make you feel… good, somehow.
+
+[Kenzie Liby] 14:36:49
+Kind of like internal regulation.
+
+[Patrick M. Hancock] 14:36:52
+Yeah.
+
+[Patrick M. Hancock] 14:36:57
+And, you know, that fits into, like, our… A-B process.
+
+[Patrick M. Hancock] 14:37:04
+I think… where does that show up in Orontology? Yeah, the opponent process theory.
+
+[Patrick M. Hancock] 14:37:14
+Can't quite remember, but I know it's there.
+
+[Luke Watson] 14:37:17
+Would it be near arbitration? Non-associated, then.
+
+[Patrick M. Hancock] 14:37:20
+Probably…
+
+[Maria Baloch] 14:37:47
+Okay, any other thoughts? Yeah.
+
+[Patrick M. Hancock] 14:37:50
+Uh, nope. I think, uh…
+
+[Maria Baloch] 14:38:25
+First time smoking weed. You ready? I think so. We'll rip that shit, bro. Should I?
+
+[Maria Baloch] 14:38:31
+Do a trick? Do you know any? No. Try exhaling from your nose. That's… Not totally lame.
+
+[Maria Baloch] 14:38:51
+Oh, yeah.
+
+[Patrick M. Hancock] 14:38:51
+I couldn't really see that one, unfortunately.
+
+[Maria Baloch] 14:38:51
+How will I know if I'm high? Oh, you'll know.
+
+[Maria Baloch] 14:38:55
+Nope, nothing. Hey, doesn't always happen the first time.
+
+[Maria Baloch] 14:38:59
+I really thought… boy… What? This is it. This is definitely it. Let's go! How's it feel? Um, what's this weird sensation in my nose?
+
+[Maria Baloch] 14:39:10
+Am I bleeding? Is my nose bleeding? Uh, no. Dude, I… I think my nose is about to start bleeding.
+
+[Maria Baloch] 14:39:15
+Get it pipped out! Dude, you're trippin', try and relax. It won't stop, dude.
+
+[Maria Baloch] 14:39:20
+They stop! Oh. Out, but… now you're bleeding.
+
+[Maria Baloch] 14:39:50
+Replay it again.
+
+[Patrick M. Hancock] 14:39:53
+Right? The video is really choppy on that one, so I couldn't quite see everything.
+
+[Patrick M. Hancock] 14:39:57
+I think I've seen it before, though. Okay.
+
+[Maria Baloch] 14:40:00
+Yeah, I'll play it again. Yeah.
+
+[Maria Baloch] 14:40:04
+First time smoking weed. You ready? I think so. Well, rip that shit, bro.
+
+[Maria Baloch] 14:40:10
+Should I do a trick? Do you know any? No. Try exhaling from your nose. That's… Not totally lame.
+
+[Maria Baloch] 14:40:19
+Oh, yeah. You chokey Toke. How will I know if I'm high? Haha. Oh, you'll know.
+
+[Maria Baloch] 14:40:29
+Nope, nothing. Hey, doesn't always happen the first time.
+
+[Maria Baloch] 14:40:34
+I really thought… What? This is it. This is definitely it. Let's go! How's it feel?
+
+[Maria Baloch] 14:40:42
+Um, what… what's this weird sensation in my nose? Huh. Am I bleeding? Is my nose bleeding? Uh, no. Dude, I… I think my nose is about to start bleeding.
+
+[Maria Baloch] 14:40:51
+Get him pipped out! Dude, you're tripping, trying to relax. It won't stop, dude.
+
+[Maria Baloch] 14:40:56
+Make it stop! Oh.
+
+[Maria Baloch] 14:41:10
+Well, now you're bleeding.
+
+[Maria Baloch] 14:41:35
+Lindsay, I think we already did this now, right? If you remember it?
+
+[Kenzie Liby] 14:41:39
+Yeah. Yes, I do. I was looking at my… what I wrote for it. Um… I mean, like, we can see that the first-time user is clearly very anxious about.
+
+[Maria Baloch] 14:41:43
+Yeah.
+
+[Kenzie Liby] 14:41:51
+Um, smoking for the first time and receiving that positive peer reinforcement of doing it the right way, or impressing peers, whether they knew them beforehand or not.
+
+[Kenzie Liby] 14:42:02
+Um, and so… They received that social reinforcement.
+
+[Kenzie Liby] 14:42:07
+Right in the beginning, but… then they get very anxious and start to think that their nose is bleeding.
+
+[Maria Baloch] 14:42:16
+Yeah, so as for now, what terms we have is positive reinforcement.
+
+[Maria Baloch] 14:42:21
+Social reward. Status, anxious?
+
+[Maria Baloch] 14:42:26
+We have drug use as a setting. And the drug name is… So, any other annotations, terms that we can extract from here?
+
+[Patrick M. Hancock] 14:42:39
+Yeah, well, it's the first time. What?
+
+[Maria Baloch] 14:42:40
+And positive reinforce… Sorry?
+
+[Patrick M. Hancock] 14:42:44
+Oh, uh, I mean, it's their first time, so we could throw an acquisition.
+
+[Patrick M. Hancock] 14:42:49
+We wanted to… Um, I'm interested in the fact that they said it doesn't always happen.
+
+[Patrick M. Hancock] 14:43:01
+So there is something about…
+
+[Luke Watson] 14:43:04
+Yeah, for me, what I'm kind of seeing is, like. This guy's, like, you know, some, like, an experienced user he's used quite a bit, and he's trying to relate to maybe other people who are experienced users, like, showing it to, like, a friend.
+
+[Luke Watson] 14:43:18
+That hasn't used before. And so they kind of… maybe, like, sort of a social thing, like, trying to get their friends to use it, and just kind of messing with them a little bit.
+
+[Luke Watson] 14:43:31
+Teaching them what to do, and… Leading them through the experience of it.
+
+[Patrick M. Hancock] 14:43:34
+You know…
+
+[Maria Baloch] 14:43:38
+Kind of social reward. Or no, that's something else.
+
+[Patrick M. Hancock] 14:43:41
+For sure. No, I think that's… that's definitely it.
+
+[Kenzie Liby] 14:43:46
+Mm-hmm.
+
+[Maria Baloch] 14:43:51
+Hm.
+
+[Maria Baloch] 14:44:06
+That's it. Let's move.
+
+[Maria Baloch] 14:44:21
+If I'm going to… Before I start this video.
+
+[Maria Baloch] 14:44:25
+If I'm going to, for example, let me show you how I'm… Making the annotations.
+
+[Maria Baloch] 14:44:54
+So, setting is drug-related, reinforcement is positive, reinforcer, like this I'm doing, right? If I'm going to put.
+
+[Maria Baloch] 14:45:02
+Uh, acquisition. Under what category should I put acquisition?
+
+[Patrick M. Hancock] 14:45:11
+Maybe, like… stage of conditioning, or… type of behavior?
+
+[Maria Baloch] 14:45:26
+Or type of behavior. Behavior.
+
+[Maria Baloch] 14:45:39
+Can you see this… this, um… Acquisition term for our next meeting.
+
+[Maria Baloch] 14:45:45
+Which category should we put it into?
+
+[Patrick M. Hancock] 14:45:51
+Yeah, it's property of conditioning.
+
+[Maria Baloch] 14:45:59
+Yeah.
+
+[Patrick M. Hancock] 14:45:59
+Or maybe even a stage of. I don't know that we need to make that distinction.
+
+[Maria Baloch] 14:46:09
+Okay, we will confirm this. We will also ask this thing.
+
+[Maria Baloch] 14:46:20
+Let's go through the example.
+
+[Maria Baloch] 14:46:38
+It's a sign that I warned you I might cry.
+
+[Maria Baloch] 14:46:44
+What is a bong?
+
+[Patrick M. Hancock] 14:46:49
+I can't see the video, I'm sorry. It… I only heard the audio.
+
+[Maria Baloch] 14:46:53
+Okay.
+
+[Maria Baloch] 14:46:59
+Can you see it?
+
+[Patrick M. Hancock] 14:47:00
+I can see it, and I don't have audio, but it's just a song, right? So… I don't know that the audio is as important as…
+
+[Maria Baloch] 14:47:03
+I think it's about…
+
+[Maria Baloch] 14:47:07
+Yeah. Uh, yeah, there's a song, and uh… I think there is just one cover page.
+
+[Maria Baloch] 14:47:18
+I don't know if you can see it or not.
+
+[Patrick M. Hancock] 14:47:30
+Yeah. Was there any more text? After, like, the… this first one at… Here.
+
+[Luke Watson] 14:47:31
+I don't think so.
+
+[Patrick M. Hancock] 14:47:31
+Okay. So, like, he… Oh.
+
+[Maria Baloch] 14:47:34
+Sorry, Patrick, I cannot hear you.
+
+[Patrick M. Hancock] 14:47:39
+So basically, they… they… based on the song lyrics, they lost or broke the bong?
+
+[Patrick M. Hancock] 14:47:44
+Is that what's going on here?
+
+[Luke Watson] 14:47:50
+I cried.
+
+[Patrick M. Hancock] 14:47:51
+Yeah.
+
+[Kenzie Liby] 14:47:53
+Some kind of loss.
+
+[Patrick M. Hancock] 14:48:08
+What do we call that?
+
+[Luke Watson] 14:48:11
+But, um, I think you asked a question, Maria, about a bong. It's just a big glass tube that you'd smoke weed out of.
+
+[Maria Baloch] 14:48:20
+Okay. Okay.
+
+[Luke Watson] 14:48:20
+It has, like, water in the bottom. Yeah. Just another way to take it in.
+
+[Maria Baloch] 14:48:25
+Okay.
+
+[Maria Baloch] 14:48:31
+What is the behavior that we can see here looks like?
+
+[Maria Baloch] 14:48:34
+Let's… let me play it again. I think my internet is fine now. You can hear? Hear me?
+
+[Patrick M. Hancock] 14:48:38
+I can hear you.
+
+[Luke Watson] 14:48:39
+Mm-hmm.
+
+[Maria Baloch] 14:48:52
+Yeah, that's pretty good.
+
+[Maria Baloch] 14:48:53
+I think it's about something that I warned you I might cry and.
+
+[Maria Baloch] 14:48:58
+That's it. Were you guys able to see the video? No? Okay.
+
+[Patrick M. Hancock] 14:49:01
+No.
+
+[Maria Baloch] 14:49:06
+No one… no one can see it?
+
+[Patrick M. Hancock] 14:49:08
+I can… it's just frozen on, like, the first… second of the video.
+
+[Maria Baloch] 14:49:13
+Yeah. You can save… you can, Kinsey?
+
+[Patrick M. Hancock] 14:49:14
+And I can hear the audio coming in.
+
+[Kenzie Liby] 14:49:17
+Yeah, but I'm with Patrick, it's stuck at… zero seconds.
+
+[Maria Baloch] 14:49:23
+Oh…
+
+[Kenzie Liby] 14:49:25
+I mean, I kind of think I understand what's going on here, like… the friends asking where… where's the bong that we used to use all the time, and… the idea is that it's… it's gone, it's broken, it's lost, um…
+
+[Luke Watson] 14:49:28
+Mm-hmm.
+
+[Kenzie Liby] 14:49:38
+They sold it, whatever.
+
+[Patrick M. Hancock] 14:49:41
+Yeah. Um. I'm just trying to think about where to put that exactly, because… Clearly, the bong was important to them.
+
+[Patrick M. Hancock] 14:49:57
+And by extension, maybe, like, the drug? Usage is also important to them.
+
+[Kenzie Liby] 14:50:02
+It might have been, um, like a… like, a social bonding kind of thing?
+
+[Patrick M. Hancock] 14:50:07
+Yeah. I don't know that I can say a ton about this one other than just, like.
+
+[Patrick M. Hancock] 14:50:15
+You know. Drug use was important to them.
+
+[Luke Watson] 14:50:20
+It may be a little bit, like, habitual use, because he used to bring it everywhere.
+
+[Luke Watson] 14:50:26
+So much that other people are, like, associating it with them.
+
+[Patrick M. Hancock] 14:50:30
+That's true.
+
+[Kenzie Liby] 14:50:32
+I think, like… like, foremost social connection to, like.
+
+[Luke Watson] 14:50:32
+Yeah, that's the guy with the bond.
+
+[Kenzie Liby] 14:50:37
+He always has it. I can talk to him. And whatnot.
+
+[Patrick M. Hancock] 14:50:43
+Well, I think related to that, too, like, they say, smoke buddy, they don't say friend, they specifically say smoke buddy.
+
+[Kenzie Liby] 14:50:49
+Mm-hmm.
+
+[Patrick M. Hancock] 14:50:50
+Which is kind of interesting.
+
+[Patrick M. Hancock] 14:51:03
+I mean…
+
+[Maria Baloch] 14:51:04
+So we'll be… mhm.
+
+[Maria Baloch] 14:51:17
+Will we be using the term habituated over here? Or habit formation behavior type.
+
+[Patrick M. Hancock] 14:51:25
+Yeah, I would say habit.
+
+[Maria Baloch] 14:51:29
+Habit.
+
+[Patrick M. Hancock] 14:51:32
+Habitual behavior.
+
+[Maria Baloch] 14:51:36
+Which is a year. Um, is it type of behavior? Uh, I don't think so.
+
+[Patrick M. Hancock] 14:51:49
+Oh, I see. Um… It's… it's underneath… it's a type of behavior.
+
+[Patrick M. Hancock] 14:51:55
+But it says habit behavior. I already call it habitual, but… you know, kind of the same thing.
+
+[Maria Baloch] 14:52:02
+You mean habit formation behavior?
+
+[Patrick M. Hancock] 14:52:06
+Not necessarily formation, right, because we're not seeing the formation happen.
+
+[Patrick M. Hancock] 14:52:11
+Um, we're not seeing the acquisition, we're seeing, like. The asymptote, or when they… have… when the habit is established, and they bring it everywhere.
+
+[Patrick M. Hancock] 14:52:27
+Up until the point where they can't, because of whatever happened to it.
+
+[Maria Baloch] 14:52:51
+I really can't hear. My internet is not stable.
+
+[Maria Baloch] 14:52:58
+So what we agreed upon is the habit behavior.
+
+[Patrick M. Hancock] 14:53:11
+Yeah. Um…
+
+[Maria Baloch] 14:53:12
+Hello?
+
+[Patrick M. Hancock] 14:53:16
+I can hear you. So yes, habit, behavior, habitual behavior. That would just be, you know.
+
+[Patrick M. Hancock] 14:53:23
+We're describing the same thing, it's just spelling.
+
+[Maria Baloch] 14:53:28
+Okay.
+
+[Maria Baloch] 14:53:33
+Anything else?
+
+[Patrick M. Hancock] 14:53:36
+Um… Yeah, I guess just, like… the social aspects that Kenzie mentioned already.
+
+[Kenzie Liby] 14:53:38
+Could you put…
+
+[Maria Baloch] 14:53:47
+Social aspects. So, in which category should I put this?
+
+[Maria Baloch] 14:53:55
+Reward?
+
+[Patrick M. Hancock] 14:53:58
+Yeah, social reward.
+
+[Maria Baloch] 14:54:02
+Social reward. Okay.
+
+[Maria Baloch] 14:54:22
+We have 6 minutes. I think we can go through one more video.
+
+[Maria Baloch] 14:55:01
+Let's go get…
+
+[Maria Baloch] 14:55:01
+Aw, dang… Aw, dang it! Aw, dang it!
+
+[Maria Baloch] 14:55:05
+Aw, dang it!
+
+[Maria Baloch] 14:55:07
+I mean, I didn't see the video, so I have to play it again.
+
+[Patrick M. Hancock] 14:55:08
+Yeah, I think please restart it, because… I heard some of the audio, but that's it.
+
+[Maria Baloch] 14:55:14
+Let's go gambling! Aw, dang it!
+
+[Maria Baloch] 14:55:15
+Yesterday?
+
+[Patrick M. Hancock] 14:55:19
+Yeah, restart it.
+
+[Maria Baloch] 14:55:25
+No gambling! Aw, dang it! Aw, dang it! Aw, dang it!
+
+[Maria Baloch] 14:55:31
+Aw, dang it!
+
+[Maria Baloch] 14:55:43
+So first, this is second caption, does nothing but smoke when hanging out.
+
+[Patrick M. Hancock] 14:55:48
+Mm-hmm.
+
+[Maria Baloch] 14:55:52
+And then smokes while draggers. I don't know what this is.
+
+[Maria Baloch] 14:56:00
+Judges others for how they consume.
+
+[Maria Baloch] 14:56:09
+Only uses you to smoke them out.
+
+[Patrick M. Hancock] 14:56:15
+Anything after that? What's the first caption?
+
+[Maria Baloch] 14:56:18
+Yeah. Let's make gardening friends.
+
+[Patrick M. Hancock] 14:56:23
+Is there anything in between that and… only smokes when hanging out.
+
+[Maria Baloch] 14:56:33
+Yeah, after this, it is… does nothing but smoke when hanging out.
+
+[Patrick M. Hancock] 14:56:47
+Okay, so then… with the audio, what we're seeing is, like.
+
+[Patrick M. Hancock] 14:56:54
+These are, you know, inappropriate or annoying behaviors. That you might encounter when you're trying to meet new people to… hang out and smoke with?
+
+[Patrick M. Hancock] 14:57:06
+So, whether that's just, like, they clearly don't want to talk to you, or get to know you, or be friends with you, they just want you to give.
+
+[Patrick M. Hancock] 14:57:14
+Or, like, provide weed for the session.
+
+[Kenzie Liby] 14:57:20
+Right, um… They're definitely, like, looking for peers and friends that they can… smoke with. Um, and I think they're listing undesirable traits.
+
+[Luke Watson] 14:57:42
+Yeah, some problematic consumption behaviors, like… Smoking incessantly.
+
+[Kenzie Liby] 14:57:42
+Um, in people that they've experienced.
+
+[Patrick M. Hancock] 14:57:42
+Mm-hmm.
+
+[Kenzie Liby] 14:57:43
+Mm-hmm.
+
+[Patrick M. Hancock] 14:57:43
+Yeah.
+
+[Luke Watson] 14:57:44
+Smokey.
+
+[Maria Baloch] 14:57:44
+And I say this is drug-related behavior? No. What was it? Drug-seeking behavior.
+
+[Patrick M. Hancock] 14:57:50
+Is it drug-seeking?
+
+[Luke Watson] 14:57:58
+That's quite special.
+
+[Patrick M. Hancock] 14:58:03
+Yeah, and one of these things, I guess, is a little bit different than the others, where.
+
+[Patrick M. Hancock] 14:58:07
+So, like… you know, mooching off of people's, like.
+
+[Patrick M. Hancock] 14:58:13
+Weed, or… being rude about how much or how little.
+
+[Patrick M. Hancock] 14:58:19
+You're taking is to think a little bit different than, like, smoking while pregnant.
+
+[Patrick M. Hancock] 14:58:25
+Because that is, like… Probably. You know, is that illegal? I'm actually not sure.
+
+[Kenzie Liby] 14:58:33
+Well, none of it… I don't believe it's illegal, but it's.
+
+[Patrick M. Hancock] 14:58:33
+I assume?
+
+[Kenzie Liby] 14:58:36
+Heavily frowned upon. Like, it's not healthy.
+
+[Patrick M. Hancock] 14:58:40
+Yeah.
+
+[Patrick M. Hancock] 14:58:46
+I mean, I… hmm…
+
+[Kenzie Liby] 14:58:48
+I don't think you're supposed to use any substances.
+
+[Kenzie Liby] 14:58:56
+Yeah, it says you're not supposed to.
+
+[Patrick M. Hancock] 14:58:57
+I kind of need to, like, look this up now, because I'm… Pretty sure that… Drinking while pregnant, or like, yeah, using alcohol while pregnant is… illegal.
+
+[Patrick M. Hancock] 14:59:09
+I guess it depends, okay.
+
+[Kenzie Liby] 14:59:12
+It says no amount of marijuana has been proven safe during pregnancy.
+
+[Maria Baloch] 14:59:13
+But… why, um… Uh, the word braggers…
+
+[Maria Baloch] 14:59:30
+Means threatened.
+
+[Patrick M. Hancock] 14:59:31
+Yeah, it means pregnant. I think that's what you're asking, your audio cut out a little bit.
+
+[Maria Baloch] 14:59:41
+Okay. Okay.
+
+[Maria Baloch] 14:59:56
+So, instead of using word, uh, annoying, can we use… uh, frustrating.
+
+[Patrick M. Hancock] 15:00:04
+Mmm…
+
+[Maria Baloch] 15:00:05
+Or no, they are different.
+
+[Patrick M. Hancock] 15:00:08
+Yeah, I think… Frustrating, I wouldn't use here because… They are… Well, okay, hang on.
+
+[Patrick M. Hancock] 15:00:21
+Now that I think about it, it depends. Um, because here, the drug reinforcer.
+
+[Patrick M. Hancock] 15:00:26
+They are getting, but they seem to want. The social reinforcement, and that's what they're not getting.
+
+[Patrick M. Hancock] 15:00:34
+So, yeah, I think maybe frustration is appropriate, actually.
+
+[Luke Watson] 15:00:38
+Yeah, they're frustrated by the lack of social reward, making good friends.
+
+[Patrick M. Hancock] 15:00:42
+Yeah.
+
+[Luke Watson] 15:00:43
+That smoke, like, they do. Or consume at the same… Right? Aren't consumed with the…
+
+[Kenzie Liby] 15:00:53
+Thing intensity.
+
+[Maria Baloch] 15:00:56
+Do we have reinforcement here?
+
+[Luke Watson] 15:01:22
+Punishing.
+
+[Maria Baloch] 15:01:27
+Um, and… brilliant.
+
+[Patrick M. Hancock] 15:01:28
+Well, see, that's the hard part, right? Is that, like. The drug usage is reinforcing.
+
+[Luke Watson] 15:01:39
+But it seems like, yeah, they're becoming dis… discouraged searching for friends.
+
+[Patrick M. Hancock] 15:01:39
+They just have this… this other aspect.
+
+[Patrick M. Hancock] 15:01:45
+Right.
+
+[Maria Baloch] 15:01:47
+So, it means if there is drug usage, then there should be positive reinforcement.
+
+[Maria Baloch] 15:01:53
+In all the videos that we have seen?
+
+[Patrick M. Hancock] 15:01:57
+Not all of them. So… and we're making some assumptions here, but… there's two different kinds of reinforcement, right? We've got positive and negative.
+
+[Patrick M. Hancock] 15:02:07
+When people take drugs to, like, have fun, or feel good.
+
+[Patrick M. Hancock] 15:02:13
+Uh, or pleasure, you know, any pleasurable stimulus. That's positive reinforcement.
+
+[Patrick M. Hancock] 15:02:18
+But there is another, like, I think pretty prominent theory that people can use drugs to, like, escape.
+
+[Patrick M. Hancock] 15:02:25
+Negative emotions or situations. In which case, since you're taking something away, that's negative reinforcement.
+
+[Maria Baloch] 15:02:35
+So, I think, uh, can you guys see any positive reinforcement here?
+
+[Patrick M. Hancock] 15:02:41
+See, I feel like it's kind of… I guess assumed that that's…
+
+[Patrick M. Hancock] 15:02:48
+It's assumed that that's what they're… looking for is… whether it's from the drug or… Friends?
+
+[Patrick M. Hancock] 15:02:58
+But maybe not.
+
+[Kenzie Liby] 15:03:01
+I do think that they're seeking. Positive reinforcement in this form of social interaction.
+
+[Kenzie Liby] 15:03:09
+Right. But they're not really receiving it, and I think that's where the problem is.
+
+[Patrick M. Hancock] 15:03:10
+Mm-hmm.
+
+[Patrick M. Hancock] 15:03:17
+Yeah.
+
+[Kenzie Liby] 15:03:18
+Because it could be then associated that… Um, having friends who also smoke is a negative thing.
+
+[Kenzie Liby] 15:03:28
+Or can be a negative thing for this person, um, since they don't… have a strong experience with positivity in that regard.
+
+[Patrick M. Hancock] 15:03:31
+Yeah. I think maybe something I need to think about a little bit more, too, is that, like.
+
+[Luke Watson] 15:03:38
+So if you think of the reinforcer as, like, another person to smoke with.
+
+[Luke Watson] 15:03:43
+They are, like, acquiring them. But not to the quality that they would like.
+
+[Maria Baloch] 15:03:47
+I'm supposed to give it a…
+
+[Kenzie Liby] 15:03:50
+Mm-hmm.
+
+[Luke Watson] 15:03:51
+And non-reward.
+
+[Maria Baloch] 15:03:56
+Only breaking.
+
+[Patrick M. Hancock] 15:03:58
+Not getting the reinforcement. Isn't always necessarily going to be the same thing as, like, being punished.
+
+[Patrick M. Hancock] 15:04:06
+I think you could make the argument that it is, but I think I would rather go, like, the… the non-rewards… what would you call it? Yeah, the frustrated non-rewards. That's probably what I would call it.
+
+[Maria Baloch] 15:04:15
+Sequence. So can we say that we have… we have negative punishment?
+
+[Luke Watson] 15:04:16
+Mm-hmm. Yeah, I think that's it.
+
+[Patrick M. Hancock] 15:04:18
+But those also then lead to extinction, so…
+
+[Patrick M. Hancock] 15:04:26
+Okay, that's a tough one. Well, I mean, yeah, I guess that there is an aspect of punishment, right? Like.
+
+[Patrick M. Hancock] 15:04:34
+If they try to make social connections, and they keep running into these issues, they're going to stop trying.
+
+[Patrick M. Hancock] 15:04:41
+And maybe, like, okay, I won't… try to be social about it. I'll just do… uh, drugs on my own.
+
+[Patrick M. Hancock] 15:04:50
+So, like, it is punishment, yes? Do we agree?
+
+[Kenzie Liby] 15:04:51
+What if…
+
+[Kenzie Liby] 15:04:55
+I definitely think so. I mean, there might be an argument for extinction here, too.
+
+[Patrick M. Hancock] 15:05:01
+Yeah.
+
+[Patrick M. Hancock] 15:05:10
+I would say… positive punishment, because what is being introduced is… things that are annoying or unpleasant.
+
+[Maria Baloch] 15:05:23
+Okay. And should we skip reinforcement here, or no, we should keep it?
+
+[Patrick M. Hancock] 15:05:30
+I would think we should keep it.
+
+[Maria Baloch] 15:05:34
+So there's reinforcement positive and punishment positive, too. They won't contradict.
+
+[Patrick M. Hancock] 15:05:47
+Yeah. Um, and frustration. I think those three things.
+
+[Patrick M. Hancock] 15:05:52
+Kind of go together.
+
+[Maria Baloch] 15:05:54
+Okay. And reinforcer is, again.
+
+[Maria Baloch] 15:05:59
+The Prime B.
+
+[Patrick M. Hancock] 15:06:04
+Ooh. Yes, yeah.
+
+[Maria Baloch] 15:06:11
+Okay, anything else?
+
+[Patrick M. Hancock] 15:06:15
+No, I think that's all I got on this one.
+
+[Maria Baloch] 15:06:18
+All right, yeah, now should we discuss the meeting time for next week?
+
+[Patrick M. Hancock] 15:06:23
+Uh, yeah, I mean, I can do the same… Next week. I can't do Thursday next week, for sure, but… Was this one set to, like, reoccur every Wednesday? I thought it was.
+
+[Maria Baloch] 15:06:33
+What was the name for that website?
+
+[Patrick M. Hancock] 15:06:35
+Because that time still works for me.
+
+[Maria Baloch] 15:06:39
+Yeah, Wednesday, 2PM. Kinsey?
+
+[Luke Watson] 15:06:39
+Yeah, it works for me, too.
+
+[Kenzie Liby] 15:06:43
+Yes, that works great.
+
+[Maria Baloch] 15:06:45
+Okay, thank you. Thank you so much, guys.
+
+[Luke Watson] 15:06:49
+Thank you, Maria.
+
+[Maria Baloch] 15:06:51
+See you next week. Yeah.
+

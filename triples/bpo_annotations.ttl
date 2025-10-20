@@ -1,0 +1,429 @@
+@prefix bpo: <http://www.semanticweb.org/maria/ontologies/2025/0/bpo#> .
+
+bpo:Video_6879589020280687877 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "weed" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReinforcement "positive reinforcement" ;
+    bpo:hasReinforcer "primary reinforcer(double check)" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@lilasianxjane/video/6879589020280687877" .
+
+bpo:Video_6929968273974889734 a bpo:ObservedEvent ;
+    bpo:hasAddiction "weed" ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "weed" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasReasoning "" ;
+    bpo:hasState "positive emotion" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@jaedengomezz/video/6929968273974889734" .
+
+bpo:Video_6935556892945026310 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasConditioning "classical conditioning" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "weed" ;
+    bpo:hasIntent "positive side effects" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReinforcer "primary reinforcer" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@jays_lil_mamas/video/6935556892945026310" .
+
+bpo:Video_6937786228943244549 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasBehavior "abstinence behavior" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "cocaine" ;
+    bpo:hasIntent "educational" ;
+    bpo:hasPunishment "positive punishment" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@dukeynewaccount/video/6937786228943244549" .
+
+bpo:Video_6951524182735867142 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrug "weed" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasReasoning "" ;
+    bpo:hasState "anxious" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@dave_mik/video/6951524182735867142" .
+
+bpo:Video_6975606488198810885 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasBehavior "behavior acquisition",
+        "escalation behavior",
+        "habit formation behavior" ;
+    bpo:hasDefinition "" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReinforcement "negative reinforcement",
+        "positive reinforcement" ;
+    bpo:hasReinforcer "primary reinforcer" ;
+    bpo:hasReward "social reward" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@slimesage/video/6975606488198810885" .
+
+bpo:Video_6980844009195457797 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReward "social reward" ;
+    bpo:hasState "irritation",
+        "negative emotional state" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@serenesarina/video/6980844009195457797" .
+
+bpo:Video_6987051807554014469 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasBehavior "relapse behavior(double check)" ;
+    bpo:hasDefinition "" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReinforcement "negative reinforcement",
+        "positive reinforcement" ;
+    bpo:hasReinforcer "primary reinforcer" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@amyzwrld/video/6987051807554014469" .
+
+bpo:Video_6999672168044825861 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "weed" ;
+    bpo:hasIntent "unintended consequences" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReward "drug reward",
+        "social reward" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@annedarambalack/video/6999672168044825861" .
+
+bpo:Video_7009029789965110533 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasBehavior "goal-directed behavior",
+        "sensation seeking behavior" ;
+    bpo:hasDefinition "" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@trippintrevor/video/7009029789965110533" .
+
+bpo:Video_7026510501681155375 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "weed" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasReasoning "" ;
+    bpo:hasState "stressed, unwind by smoking" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@tahtianasherdenn/video/7026510501681155375" .
+
+bpo:Video_7072568178198547754 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasIntent "drug abstinence" ;
+    bpo:hasOutcome "withdrawal" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReinforcement "negative reinforcement" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@richgaangg/video/7072568178198547754" .
+
+bpo:Video_7081739869973794090 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasBehavior "drug seeking behavior" ;
+    bpo:hasDefinition "" ;
+    bpo:hasIntent "drug promotion" ;
+    bpo:hasOutcome "bad outcome" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReinforcement "positive reinforcement" ;
+    bpo:hasReinforcer "primary" ;
+    bpo:hasReward "drug reward" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@kjirstenpatricia/video/7081739869973794090" .
+
+bpo:Video_7105109947456736558 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "weed" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReinforcement "negative reinforcement" ;
+    bpo:hasReinforcer "primary reinforcer" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@rensmokes/video/7105109947456736558" .
+
+bpo:Video_7119029271208758533 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasCue "drug paraphemalia" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "cocaine" ;
+    bpo:hasIntent "humurous" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@colbieloudonx/video/7119029271208758533" .
+
+bpo:Video_7136779278481427754 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "cocaine" ;
+    bpo:hasIntent "humurous" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@majonesy0/video/7136779278481427754" .
+
+bpo:Video_7139808262052023598 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@top_highlighted_moments/video/7139808262052023598" .
+
+bpo:Video_7188312879815200005 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@pvtinkiwinki420/video/7188312879815200005" .
+
+bpo:Video_7208634070438399275 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@maloutthere/video/7208634070438399275" .
+
+bpo:Video_7230348285670739227 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@dukeynewaccount/video/7230348285670739227" .
+
+bpo:Video_7237878815219780910 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "psychedelics" ;
+    bpo:hasIntent "humourous" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@realizedai/video/7237878815219780910" .
+
+bpo:Video_7242015312143666478 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@realizedai/video/7242015312143666478" .
+
+bpo:Video_7243628367663107370 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasBehavior "habitual behavior" ;
+    bpo:hasDefinition "" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReinforcement "positive reinforcement" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@trippintrevor/video/7243628367663107370" .
+
+bpo:Video_7257927160885792046 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasBehavior "escalation behavior" ;
+    bpo:hasDefinition "" ;
+    bpo:hasIntent "drug promotion" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReinforcement "positive reinforcement" ;
+    bpo:hasReinforcer "primary" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@etheralbodies/video/7257927160885792046" .
+
+bpo:Video_7309999760990031146 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasIntent "humurous" ;
+    bpo:hasPurpose "NA" ;
+    bpo:hasReasoning "" ;
+    bpo:hasSetting "home" ;
+    bpo:hasState "anxiety" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@stelluhb/video/7309999760990031146" .
+
+bpo:Video_7317299812821454110 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "weed" ;
+    bpo:hasIntent "educational" ;
+    bpo:hasPurpose "Opponent Process Theory" ;
+    bpo:hasReasoning "" ;
+    bpo:hasSetting "NA" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@docamen/video/7317299812821454110" .
+
+bpo:Video_7360851709607824686 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasBehavior "habitual behavior" ;
+    bpo:hasDefinition "" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReward "social reward" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@trippintrevor/video/7360851709607824686" .
+
+bpo:Video_7367399846938037550 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "weed" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReinforcement "negative reinforcement" ;
+    bpo:hasReinforcer "primary reinforcer(double check)" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@_vanilaice_/video/7367399846938037550" .
+
+bpo:Video_7382713524818136363 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasBehavior "drug seeking behavior" ;
+    bpo:hasDefinition "" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasPunishment "positive punishment" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReinforcement "positive reinforcement" ;
+    bpo:hasReinforcer "primary reinforcer" ;
+    bpo:hasState "frustration" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@riziblelime/video/7382713524818136363" .
+
+bpo:Video_7387936814855703850 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "weed" ;
+    bpo:hasIntent "negative side effects" ;
+    bpo:hasOutcome "penalty" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@almightyy.champ/video/7387936814855703850" .
+
+bpo:Video_7394773081220238635 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasReasoning "" ;
+    bpo:hasState "frustration" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@twinklet777/video/7394773081220238635" .
+
+bpo:Video_7396123365284613406 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "alcohol",
+        "anxweed" ;
+    bpo:hasIntent "needs to be discussed" ;
+    bpo:hasPurpose "NA" ;
+    bpo:hasReasoning "" ;
+    bpo:hasSetting "NA" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@alwaysgeekednturnt/video/7396123365284613406" .
+
+bpo:Video_7403750816554831134 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "weed" ;
+    bpo:hasIntent "drug comparision" ;
+    bpo:hasReasoning "" ;
+    bpo:hasState "calmness",
+        "higher intensity vs low intensity" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@herb_buddies2/video/7403750816554831134" .
+
+bpo:Video_7411236042851831070 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@kit.kat420bbyyy/video/7411236042851831070" .
+
+bpo:Video_7426187544791911711 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@trippintrevor/video/7426187544791911711" .
+
+bpo:Video_7430700137669725471 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasBehavior "avoidance behavior" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "weed" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasPunishment "negative punishment",
+        "positive punishment" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@r4g_do11/video/7430700137669725471" .
+
+bpo:Video_7432085351616826666 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@medazelli/video/7432085351616826666" .
+
+bpo:Video_7434261757205531935 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@akchron1clez/video/7434261757205531935" .
+
+bpo:Video_7434932897162857771 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasIntent "negative side effects" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@briannachristaa/video/7434932897162857771" .
+
+bpo:Video_7437235995575209246 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasReasoning "" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@kit.kat420bbyyy/video/7437235995575209246" .
+
+bpo:Video_7484933302286159135 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasBehavior "escalation behavior" ;
+    bpo:hasDefinition "" ;
+    bpo:hasIntent "drug demonstration" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReward "social reward" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@indacloudstv/video/7484933302286159135" .
+
+bpo:Video_7495451822082018602 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasBehavior "drug seeking behavior" ;
+    bpo:hasDefinition "" ;
+    bpo:hasDrugName "Tetrahydrocannabinol" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReward "social reward" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@dnibootwt/video/7495451822082018602" .
+
+bpo:Video_7502278358609186079 a bpo:ObservedEvent ;
+    bpo:hasAnnotationDescription "" ;
+    bpo:hasDefinition "" ;
+    bpo:hasIntent "drug-related" ;
+    bpo:hasReasoning "" ;
+    bpo:hasReward "social reward" ;
+    bpo:hasState "afraid",
+        "anxious",
+        "uncertain" ;
+    bpo:hasTimeStamp "" ;
+    bpo:hasUrl "https://www.tiktok.com/@madmanchronicles/video/7502278358609186079" .
+
