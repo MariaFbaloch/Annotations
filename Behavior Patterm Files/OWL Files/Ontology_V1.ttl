@@ -1,0 +1,276 @@
+@prefix : <http://example.org/ontology/addiction_patterns_v2#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix addict: <http://example.org/ontology/addiction_patterns_v2#> .
+@base <http://example.org/ontology/addiction_patterns_v2> .
+
+<http://example.org/ontology/addiction_patterns_v2> rdf:type owl:Ontology ;
+                                                     dc:creator "User via Python Script" ;
+                                                     dc:description "Ontology modeling addiction concepts based on user specifications and V2 definitions." ;
+                                                     rdfs:label "Addiction Behavior Patterns Ontology (Final Structure)" ;
+                                                     owl:versionInfo "1.4" .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/elements/1.1/creator
+dc:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/description
+dc:description rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://example.org/ontology/addiction_patterns_v2#affects
+addict:affects rdf:type owl:ObjectProperty ;
+               rdfs:comment "Indicates a general influence relationship between two concepts (e.g., Craving affects Incubation, Arousal affects State)." ;
+               rdfs:label "affects" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#drives
+addict:drives rdf:type owl:ObjectProperty ;
+              rdfs:comment "Indicates that a state or cue provides the motivational impetus or compulsion leading towards a behavior." ;
+              rdfs:label "drives" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#influences
+addict:influences rdf:type owl:ObjectProperty ;
+                  rdfs:comment "A general relationship indicating one concept affects another (may be less specific than reinforces/moderates/drives)." ;
+                  rdfs:label "influences" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#isFollowedBy
+addict:isFollowedBy rdf:type owl:ObjectProperty ;
+                    rdfs:comment "Indicates a temporal sequence where the subject precedes the object." ;
+                    rdfs:label "isFollowedBy" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#moderates
+addict:moderates rdf:type owl:ObjectProperty ;
+                 rdfs:comment "Indicates that a punishment consequence decreases the likelihood or modifies a behavior." ;
+                 rdfs:label "moderates" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#reinforces
+addict:reinforces rdf:type owl:ObjectProperty ;
+                  rdfs:comment "Indicates that a reinforcement consequence increases the likelihood of a behavior." ;
+                  rdfs:label "reinforces" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#resultsIn
+addict:resultsIn rdf:type owl:ObjectProperty ;
+                 rdfs:comment "Indicates that a behavior leads to an outcome (Reward, Reinforcement, Punishment)." ;
+                 rdfs:label "resultsIn" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#targets
+addict:targets rdf:type owl:ObjectProperty ;
+               rdfs:comment "Indicates that an intervention strategy aims to act upon a specific concept." ;
+               rdfs:label "targets" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#triggers
+addict:triggers rdf:type owl:ObjectProperty ;
+                rdfs:comment "Indicates that a cue or state prompts or elicits another state (like Craving) or behavior." ;
+                rdfs:label "triggers" .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://example.org/ontology/addiction_patterns_v2#hasDuration
+addict:hasDuration rdf:type owl:DatatypeProperty ;
+                   rdfs:comment "The length of time a specific behavior or state occurs." ;
+                   rdfs:label "hasDuration" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#hasFrequency
+addict:hasFrequency rdf:type owl:DatatypeProperty ;
+                    rdfs:comment "The number of times a behavior occurs within a specific time period." ;
+                    rdfs:label "hasFrequency" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#hasIntensity
+addict:hasIntensity rdf:type owl:DatatypeProperty ;
+                    rdfs:comment "Represents the strength or magnitude of a State or Craving." ;
+                    rdfs:label "hasIntensity" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#hasValence
+addict:hasValence rdf:type owl:DatatypeProperty ;
+                  rdfs:comment "Indicates the positive/negative nature (e.g., of Reinforcement, Punishment, State, Reward)." ;
+                  rdfs:label "hasValence" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#isInternal
+addict:isInternal rdf:type owl:DatatypeProperty ;
+                  rdfs:comment "Specifies if a Cue/Stimulus originates internally." ;
+                  rdfs:label "isInternal" .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://example.org/ontology/addiction_patterns_v2#AddictionConcept
+addict:AddictionConcept rdf:type owl:Class ;
+                        rdfs:label "AddictionConcept" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#Arousal
+addict:Arousal rdf:type owl:Class ;
+               rdfs:subClassOf addict:State ;
+               rdfs:label "Arousal" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#Behavior
+addict:Behavior rdf:type owl:Class ;
+                rdfs:subClassOf addict:AddictionConcept ;
+                rdfs:comment "An organism’s activities in response to external or internal stimuli, including objectively observable activities, introspectively observable activities (see covert behavior), and nonconscious processes. [AI Note: An observable and measurable action performed by a living being.]" ;
+                rdfs:label "Behavior" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#BehavioralCraving
+addict:BehavioralCraving rdf:type owl:Class ;
+                         rdfs:subClassOf addict:Craving ;
+                         rdfs:label "BehavioralCraving" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#ClassicalConditioning
+addict:ClassicalConditioning rdf:type owl:Class ;
+                             rdfs:subClassOf addict:Conditioning ;
+                             rdfs:label "ClassicalConditioning" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#Conditioning
+addict:Conditioning rdf:type owl:Class ;
+                    rdfs:subClassOf addict:AddictionConcept ;
+                    rdfs:comment "The process by which certain kinds of experience make particular actions more or less likely. [AI Note: In psychology, \"conditioning\" refers to learning through associating stimuli and responses]" ;
+                    rdfs:label "Conditioning" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#Context
+addict:Context rdf:type owl:Class ;
+               rdfs:subClassOf addict:State ;
+               rdfs:comment "Generally, the conditions or circumstances in which a particular phenomenon occurs. [AI Note: refers to the surrounding circumstances or environment that influence an individual's thoughts, feelings, and behaviors, encompassing social, cultural, and physical factors]" ;
+               rdfs:label "Context" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#Craving
+addict:Craving rdf:type owl:Class ;
+               rdfs:subClassOf addict:InternalState ;
+               rdfs:comment "An unrelenting desire, urge, or yearning. It is often one of the criteria for the diagnosis of substance or alcohol use disorder. [AI Note: A powerful emotional and motivational state that drives a person to seek out a specific substance, experience, or behavior — often despite negative consequences.]" ;
+               rdfs:label "Craving" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#Cue
+addict:Cue rdf:type owl:Class ;
+           rdfs:subClassOf addict:AddictionConcept ;
+           rdfs:comment "A stimulus, event, or object that serves to guide behavior, such as a retrieval cue, or that signals the presentation of another stimulus, event, or object, such as an unconditioned stimulus or reinforcement. [AI Note: A cue is a signal, stimulus, or event that prompts a behavior or thought — often by reminding the brain of a learned association.]" ;
+           rdfs:label "Cue" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#Environmental_State
+addict:Environmental_State rdf:type owl:Class ;
+                           rdfs:subClassOf addict:State ;
+                           rdfs:label "Environmental State" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#IncubationOfCraving
+addict:IncubationOfCraving rdf:type owl:Class ;
+                           rdfs:subClassOf addict:Craving ;
+                           rdfs:label "IncubationOfCraving" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#InternalState
+addict:InternalState rdf:type owl:Class ;
+                     rdfs:subClassOf addict:State ;
+                     rdfs:label "InternalState" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#InterventionStrategy
+addict:InterventionStrategy rdf:type owl:Class ;
+                            rdfs:subClassOf addict:AddictionConcept ;
+                            rdfs:label "InterventionStrategy" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#NegativePunishment
+addict:NegativePunishment rdf:type owl:Class ;
+                          rdfs:subClassOf addict:Punishment ;
+                          rdfs:label "NegativePunishment" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#NegativeReinforcement
+addict:NegativeReinforcement rdf:type owl:Class ;
+                             rdfs:subClassOf addict:Reinforcement ;
+                             rdfs:label "NegativeReinforcement" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#OperantConditioning
+addict:OperantConditioning rdf:type owl:Class ;
+                           rdfs:subClassOf addict:Conditioning ;
+                           rdfs:label "OperantConditioning" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#PhysicalCraving
+addict:PhysicalCraving rdf:type owl:Class ;
+                       rdfs:subClassOf addict:Craving ;
+                       rdfs:label "PhysicalCraving" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#PositivePunishment
+addict:PositivePunishment rdf:type owl:Class ;
+                          rdfs:subClassOf addict:Punishment ;
+                          rdfs:label "PositivePunishment" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#PositiveReinforcement
+addict:PositiveReinforcement rdf:type owl:Class ;
+                             rdfs:subClassOf addict:Reinforcement ;
+                             rdfs:label "PositiveReinforcement" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#Punishment
+addict:Punishment rdf:type owl:Class ;
+                  rdfs:subClassOf addict:AddictionConcept ;
+                  rdfs:label "Punishment" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#Reinforcement
+addict:Reinforcement rdf:type owl:Class ;
+                     rdfs:subClassOf addict:AddictionConcept ;
+                     rdfs:comment "The procedure that results in the frequency or probability of a response being increased in such a way. [AI Note: Reinforcement is the process of increasing the likelihood of a behavior by following it with a consequence that the individual finds rewarding or relieving.]" ;
+                     rdfs:label "Reinforcement" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#Reward
+addict:Reward rdf:type owl:Class ;
+              rdfs:subClassOf addict:AddictionConcept ;
+              rdfs:comment "Sometimes it is used to describe the intent of someone providing a consequence for behavior, rather than the effectiveness of the consequence (as is required in the definition of reinforcement) in influencing the frequency or probability of occurrence of a particular behavior. [AI Note: A reward is any outcome that increases the likelihood of a behavior being repeated.]" ;
+              rdfs:label "Reward" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#State
+addict:State rdf:type owl:Class ;
+             rdfs:subClassOf addict:AddictionConcept ;
+             rdfs:comment "Action on the part of a psychotherapist to deal with the issues and problems of a client. The selection of the intervention is guided by the nature of the problem, the orientation of the therapist, the setting, and the willingness and ability of the client to proceed with the treatment. Also called psychological intervention. [AI Note: A state is a temporary internal condition or mode of being — physical, emotional, cognitive, or physiological — that influences how a person feels, thinks, and behaves at a given moment.]" ;
+             rdfs:label "State" .
+
+
+###  http://example.org/ontology/addiction_patterns_v2#Stimulus
+addict:Stimulus rdf:type owl:Class ;
+                rdfs:subClassOf addict:State ;
+                rdfs:label "Stimulus" .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

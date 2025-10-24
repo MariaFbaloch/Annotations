@@ -1,0 +1,222 @@
+@prefix addict: <http://example.org/ontology/addiction_patterns_v2#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/ontology/addiction_patterns_v2> a owl:Ontology ;
+    rdfs:label "Addiction Behavior Patterns Ontology (Final Structure)" ;
+    dc:creator "User via Python Script" ;
+    dc:description "Ontology modeling addiction concepts based on user specifications and V2 definitions." ;
+    owl:versionInfo "1.4" .
+
+addict:BehavioralCraving a owl:Class ;
+    rdfs:label "BehavioralCraving" ;
+    rdfs:subClassOf addict:Craving .
+
+addict:ClassicalConditioning a owl:Class ;
+    rdfs:label "ClassicalConditioning" ;
+    rdfs:subClassOf addict:Conditioning .
+
+addict:Environmental_State a owl:Class ;
+    rdfs:label "Environmental State" ;
+    rdfs:subClassOf addict:State .
+
+addict:NegativePunishment a owl:Class ;
+    rdfs:label "NegativePunishment" ;
+    rdfs:subClassOf addict:Punishment .
+
+addict:NegativeReinforcement a owl:Class ;
+    rdfs:label "NegativeReinforcement" ;
+    rdfs:subClassOf addict:Reinforcement .
+
+addict:OperantConditioning a owl:Class ;
+    rdfs:label "OperantConditioning" ;
+    rdfs:subClassOf addict:Conditioning .
+
+addict:PhysicalCraving a owl:Class ;
+    rdfs:label "PhysicalCraving" ;
+    rdfs:subClassOf addict:Craving .
+
+addict:PositivePunishment a owl:Class ;
+    rdfs:label "PositivePunishment" ;
+    rdfs:subClassOf addict:Punishment .
+
+addict:PositiveReinforcement a owl:Class ;
+    rdfs:label "PositiveReinforcement" ;
+    rdfs:subClassOf addict:Reinforcement .
+
+addict:affects a owl:ObjectProperty ;
+    rdfs:label "affects" ;
+    rdfs:comment "Indicates a general influence relationship." ;
+    rdfs:domain addict:Arousal,
+        addict:Craving ;
+    rdfs:range addict:IncubationOfCraving,
+        addict:State .
+
+addict:drives a owl:ObjectProperty ;
+    rdfs:label "drives" ;
+    rdfs:comment "Indicates that a state or cue provides the motivational impetus towards a behavior." ;
+    rdfs:domain addict:Cue,
+        addict:State ;
+    rdfs:range addict:Behavior .
+
+addict:hasDuration a owl:DatatypeProperty ;
+    rdfs:label "hasDuration" ;
+    rdfs:comment "The length of time a specific behavior or state occurs." ;
+    rdfs:domain addict:Behavior,
+        addict:State ;
+    rdfs:range xsd:duration .
+
+addict:hasFrequency a owl:DatatypeProperty ;
+    rdfs:label "hasFrequency" ;
+    rdfs:comment "The number of times a behavior occurs." ;
+    rdfs:domain addict:Behavior ;
+    rdfs:range xsd:integer .
+
+addict:hasIntensity a owl:DatatypeProperty ;
+    rdfs:label "hasIntensity" ;
+    rdfs:comment "Represents the strength or magnitude." ;
+    rdfs:domain addict:Craving,
+        addict:State ;
+    rdfs:range xsd:float .
+
+addict:hasValence a owl:DatatypeProperty ;
+    rdfs:label "hasValence" ;
+    rdfs:comment "Indicates positive/negative nature." ;
+    rdfs:domain addict:Punishment,
+        addict:Reinforcement,
+        addict:Reward,
+        addict:State ;
+    rdfs:range xsd:string .
+
+addict:influences a owl:ObjectProperty ;
+    rdfs:label "influences" ;
+    rdfs:comment "A general relationship indicating one concept affects another." ;
+    rdfs:domain addict:Context,
+        addict:State ;
+    rdfs:range addict:Behavior,
+        addict:Craving .
+
+addict:isFollowedBy a owl:ObjectProperty ;
+    rdfs:label "isFollowedBy" ;
+    rdfs:comment "Indicates a temporal sequence." ;
+    rdfs:domain addict:Behavior ;
+    rdfs:range addict:Punishment,
+        addict:Reinforcement,
+        addict:Reward .
+
+addict:isInternal a owl:DatatypeProperty ;
+    rdfs:label "isInternal" ;
+    rdfs:comment "Specifies if a Cue/Stimulus originates internally." ;
+    rdfs:domain addict:Cue,
+        addict:Stimulus ;
+    rdfs:range xsd:boolean .
+
+addict:moderates a owl:ObjectProperty ;
+    rdfs:label "moderates" ;
+    rdfs:comment "Indicates that a punishment consequence decreases the likelihood or modifies a behavior." ;
+    rdfs:domain addict:Punishment ;
+    rdfs:range addict:Behavior .
+
+addict:reinforces a owl:ObjectProperty ;
+    rdfs:label "reinforces" ;
+    rdfs:comment "Indicates that a reinforcement consequence increases the likelihood of a behavior." ;
+    rdfs:domain addict:Reinforcement ;
+    rdfs:range addict:Behavior .
+
+addict:resultsIn a owl:ObjectProperty ;
+    rdfs:label "resultsIn" ;
+    rdfs:comment "Indicates that a behavior leads to an outcome." ;
+    rdfs:domain addict:Behavior ;
+    rdfs:range addict:Punishment,
+        addict:Reinforcement,
+        addict:Reward .
+
+addict:targets a owl:ObjectProperty ;
+    rdfs:label "targets" ;
+    rdfs:comment "Indicates that an intervention strategy aims to act upon a specific concept." ;
+    rdfs:domain addict:InterventionStrategy ;
+    rdfs:range addict:Behavior,
+        addict:Conditioning,
+        addict:Craving,
+        addict:Cue,
+        addict:Punishment,
+        addict:Reinforcement,
+        addict:State .
+
+addict:triggers a owl:ObjectProperty ;
+    rdfs:label "triggers" ;
+    rdfs:comment "Indicates that a cue or state prompts or elicits another state or behavior." ;
+    rdfs:domain addict:Cue,
+        addict:State ;
+    rdfs:range addict:Behavior,
+        addict:Craving .
+
+addict:Arousal a owl:Class ;
+    rdfs:label "Arousal" ;
+    rdfs:subClassOf addict:State .
+
+addict:Context a owl:Class ;
+    rdfs:label "Context" ;
+    rdfs:comment "Generally, the conditions or circumstances in which a particular phenomenon occurs. [AI Note: refers to the surrounding circumstances or environment that influence an individual's thoughts, feelings, and behaviors, encompassing social, cultural, and physical factors]" ;
+    rdfs:subClassOf addict:State .
+
+addict:IncubationOfCraving a owl:Class ;
+    rdfs:label "IncubationOfCraving" ;
+    rdfs:subClassOf addict:Craving .
+
+addict:InternalState a owl:Class ;
+    rdfs:label "InternalState" ;
+    rdfs:subClassOf addict:State .
+
+addict:InterventionStrategy a owl:Class ;
+    rdfs:label "InterventionStrategy" ;
+    rdfs:subClassOf addict:AddictionConcept .
+
+addict:Stimulus a owl:Class ;
+    rdfs:label "Stimulus" ;
+    rdfs:subClassOf addict:State .
+
+addict:Conditioning a owl:Class ;
+    rdfs:label "Conditioning" ;
+    rdfs:comment "The process by which certain kinds of experience make particular actions more or less likely. [AI Note: In psychology, \"conditioning\" refers to learning through associating stimuli and responses]" ;
+    rdfs:subClassOf addict:AddictionConcept .
+
+addict:Reward a owl:Class ;
+    rdfs:label "Reward" ;
+    rdfs:comment "Sometimes it is used to describe the intent of someone providing a consequence for behavior, rather than the effectiveness of the consequence (as is required in the definition of reinforcement) in influencing the frequency or probability of occurrence of a particular behavior. [AI Note: A reward is any outcome that increases the likelihood of a behavior being repeated.]" ;
+    rdfs:subClassOf addict:AddictionConcept .
+
+addict:Cue a owl:Class ;
+    rdfs:label "Cue" ;
+    rdfs:comment "A stimulus, event, or object that serves to guide behavior, such as a retrieval cue, or that signals the presentation of another stimulus, event, or object, such as an unconditioned stimulus or reinforcement. [AI Note: A cue is a signal, stimulus, or event that prompts a behavior or thought — often by reminding the brain of a learned association.]" ;
+    rdfs:subClassOf addict:AddictionConcept .
+
+addict:Punishment a owl:Class ;
+    rdfs:label "Punishment" ;
+    rdfs:subClassOf addict:AddictionConcept .
+
+addict:Reinforcement a owl:Class ;
+    rdfs:label "Reinforcement" ;
+    rdfs:comment "The procedure that results in the frequency or probability of a response being increased in such a way. [AI Note: Reinforcement is the process of increasing the likelihood of a behavior by following it with a consequence that the individual finds rewarding or relieving.]" ;
+    rdfs:subClassOf addict:AddictionConcept .
+
+addict:AddictionConcept a owl:Class ;
+    rdfs:label "AddictionConcept" .
+
+addict:Craving a owl:Class ;
+    rdfs:label "Craving" ;
+    rdfs:comment "An unrelenting desire, urge, or yearning. It is often one of the criteria for the diagnosis of substance or alcohol use disorder. [AI Note: A powerful emotional and motivational state that drives a person to seek out a specific substance, experience, or behavior — often despite negative consequences.]" ;
+    rdfs:subClassOf addict:InternalState .
+
+addict:Behavior a owl:Class ;
+    rdfs:label "Behavior" ;
+    rdfs:comment "An organism’s activities in response to external or internal stimuli, including objectively observable activities, introspectively observable activities (see covert behavior), and nonconscious processes. [AI Note: An observable and measurable action performed by a living being.]" ;
+    rdfs:subClassOf addict:AddictionConcept .
+
+addict:State a owl:Class ;
+    rdfs:label "State" ;
+    rdfs:comment "Action on the part of a psychotherapist to deal with the issues and problems of a client. The selection of the intervention is guided by the nature of the problem, the orientation of the therapist, the setting, and the willingness and ability of the client to proceed with the treatment. Also called psychological intervention. [AI Note: A state is a temporary internal condition or mode of being — physical, emotional, cognitive, or physiological — that influences how a person feels, thinks, and behaves at a given moment.]" ;
+    rdfs:subClassOf addict:AddictionConcept .
+

@@ -1,0 +1,1455 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.w3.org/2002/07/owl"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <Ontology/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000157 -->
+
+    <ObjectProperty rdf:about="http://purl.obolibrary.org/obo/0000157">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/0000060"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/0000061"/>
+        <rdfs:label>determines</rdfs:label>
+    </ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000158 -->
+
+    <ObjectProperty rdf:about="http://purl.obolibrary.org/obo/0000158">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>drives</rdfs:label>
+    </ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000159 -->
+
+    <ObjectProperty rdf:about="http://purl.obolibrary.org/obo/0000159">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>drives</rdfs:label>
+    </ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000160 -->
+
+    <ObjectProperty rdf:about="http://purl.obolibrary.org/obo/0000160">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/0000152"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>moderates</rdfs:label>
+    </ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000164 -->
+
+    <ObjectProperty rdf:about="http://purl.obolibrary.org/obo/0000164">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/0000156"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/0000059"/>
+        <rdfs:label>has effect</rdfs:label>
+    </ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000165 -->
+
+    <ObjectProperty rdf:about="http://purl.obolibrary.org/obo/0000165">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/0000133"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>is a product of</rdfs:label>
+    </ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000166 -->
+
+    <ObjectProperty rdf:about="http://purl.obolibrary.org/obo/0000166">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/0000121"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/0000132"/>
+        <rdfs:label>effects</rdfs:label>
+    </ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000168 -->
+
+    <ObjectProperty rdf:about="http://purl.obolibrary.org/obo/0000168">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/0000107"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/0000060"/>
+        <rdfs:label>leads to</rdfs:label>
+    </ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000169 -->
+
+    <ObjectProperty rdf:about="http://purl.obolibrary.org/obo/0000169">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/0000079"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>reinforces a </rdfs:label>
+    </ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000171 -->
+
+    <ObjectProperty rdf:about="http://purl.obolibrary.org/obo/0000171">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>incentive salience</rdfs:label>
+    </ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000172 -->
+
+    <ObjectProperty rdf:about="http://purl.obolibrary.org/obo/0000172">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>cue reactivity</rdfs:label>
+    </ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000173 -->
+
+    <ObjectProperty rdf:about="http://purl.obolibrary.org/obo/0000173">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>predictive reliability </rdfs:label>
+    </ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000174 -->
+
+    <ObjectProperty rdf:about="http://purl.obolibrary.org/obo/0000174">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/0000070"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/0000144"/>
+        <rdfs:label>leads to</rdfs:label>
+    </ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000175 -->
+
+    <ObjectProperty rdf:about="http://purl.obolibrary.org/obo/0000175">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/0000144"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>shapes</rdfs:label>
+    </ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000001 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000001">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment>An organism’s activities in response to external or internal stimuli, including objectively observable activities, introspectively observable activities (see covert behavior), and nonconscious processes.</rdfs:comment>
+        <rdfs:label>behavior</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000002 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000002">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:comment>The calm phase has been disrupted, a trigger has been identified, and now we enter the escalation phase. This is where things can start to move a bit quicker on the acting-out cycle. Individuals in this phase begin to experience a heightened emotional state, often characterized by frustration, annoyance, or even anger(</rdfs:comment>
+        <rdfs:label>escalation behavior</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000003 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000003">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:comment>The goal of de-escalation is to reduce the intensity of a volatile or potentially dangerous situation.</rdfs:comment>
+        <rdfs:label>descalation behavior</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000004 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000004">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:comment>The characteristic of individuals who tend to direct their behaviors toward attaining goals, particularly long-term goals.</rdfs:comment>
+        <rdfs:label>goal oriented behavior</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000005 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000005">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:comment>Sporadic means irregular, infrequent, and unpredictable — something that happens occasionally and without a consistent pattern.</rdfs:comment>
+        <rdfs:label>sporadic behavior</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000006 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000006">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>spontaneous behavior</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000007 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000007">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>addiction</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000008 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000008">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:comment>The recurrence of a disorder or disease after a period of improvement or apparent cure. The term also refers to recurrence of substance abuse after a period of abstinence.</rdfs:comment>
+        <rdfs:label>relapse</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000009 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000009">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>action</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000010 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000010">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>decision-making</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000011 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000011">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>habit</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000012 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000012">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>habitual behavior</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000013 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000013">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>compulsive behavior</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000014 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000014">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>cue-triggered response</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000015 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000015">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>response</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000016 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000016">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>self-administration</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000017 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000017">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>sign-tracking</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000018 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000018">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>goal-tracking</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000019 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000019">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>cue-induced reinstatement</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000020 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000020">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>conditioned response</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000021 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000021">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000001"/>
+        <rdfs:label>Compulsive drug-seeking behavior</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000022 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000022">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label>behavior pattern</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000023 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000023">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>Addictive behavior</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000024 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000024">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>Drug-seeking behavior</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000025 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000025">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>Drug-taking behavior</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000026 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000026">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>Compulsive behavior</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000027 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000027">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>Relapse pattern</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000028 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000028">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>Binge (used in context of binge drug use)</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000029 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000029">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>Habit</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000030 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000030">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>Habitual behavior</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000031 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000031">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>Sign-tracking</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000032 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000032">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>Goal-tracking</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000033 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000033">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>Stimulus-response pattern</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000034 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000034">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>Conditioned response</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000035 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000035">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>Incentive sensitization</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000036 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000036">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>Motivational compulsion</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000037 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000037">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>Decision-making bias</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000038 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000038">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>abstinence</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000039 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000039">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000022"/>
+        <rdfs:label>state-dependent responding</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000040 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000040">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment>The condition or status of an entity or system at a particular time that is characterized by relative stability of its basic components or elements.</rdfs:comment>
+        <rdfs:label>state</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000041 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000041">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>environmental state</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000042 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000042">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>contextual state </rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000043 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000043">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>incentive salience</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000044 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000044">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>reward anticipation</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000045 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000045">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>stress</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000046 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000046">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>withdrawal</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000047 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000047">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>distress</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000048 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000048">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>anxiety</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000049 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000049">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>emotional excitement</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000050 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000050">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>negative effect</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000051 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000051">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>depression</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000052 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000052">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>inhabitory control</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000053 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000053">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>attentional bias</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000054 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000054">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>uncertain</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000055 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000055">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>impulse control</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000057 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000057">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>compulsion</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000058 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000058">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>perception of the state</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000059 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000059">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>arousal</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000060 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000060">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000040"/>
+        <rdfs:label>response</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000061 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000061">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label>outcome</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000062 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000062">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000061"/>
+        <rdfs:comment>Sometimes it is used to describe the intent of someone providing a consequence for behavior, rather than the effectiveness of the consequence (as is required in the definition of reinforcement) in influencing the frequency or probability of occurrence of a particular behavior.</rdfs:comment>
+        <rdfs:label>reward</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000064 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000064">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000061"/>
+        <rdfs:label>liking</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000065 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000065">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000061"/>
+        <rdfs:label>negative consequences</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000066 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000066">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000061"/>
+        <rdfs:label>tolerance</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000067 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000067">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000061"/>
+        <rdfs:label>sensitization</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000068 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000068">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000061"/>
+        <rdfs:label>relapse</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000069 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000069">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000061"/>
+        <rdfs:label> punishment</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000070 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000070">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment>Behavioral interventions are interventions designed to affect the actions that individuals take with regard to their health. The typical medical intervention is a clinical trial of a particular drug, surgery, or device. </rdfs:comment>
+        <rdfs:label>behavior intervention</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000071 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000071">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment>The process by which certain kinds of experience make particular actions more or less likely.</rdfs:comment>
+        <rdfs:label>conditioning</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000072 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000072">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000071"/>
+        <rdfs:comment>A type of learning in which an initially neutral stimulus—the conditioned stimulus (CS)—when paired with a stimulus that elicits a reflex response—the unconditioned stimulus (US)—results in a learned, or conditioned, response (CR) when the CS is presented.</rdfs:comment>
+        <rdfs:label>classical conditioning</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000073 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000073">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000071"/>
+        <rdfs:comment>The process in which behavioral change (i.e., learning) occurs as a function of the consequences of behavior. </rdfs:comment>
+        <rdfs:label>operand conditioning</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000074 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000074">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000071"/>
+        <rdfs:label>pavlovian conditioning</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000075 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000075">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000071"/>
+        <rdfs:label>instrumental conditioning</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000078 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000078">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000071"/>
+        <rdfs:label>associative learning</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000079 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000079">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000073"/>
+        <rdfs:comment>The procedure that results in the frequency or probability of a response being increased in such a way.</rdfs:comment>
+        <rdfs:label>reinforcement</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000080 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000080">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000079"/>
+        <rdfs:label>incentive sensitization</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000081 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000081">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000079"/>
+        <rdfs:label>habituation</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000082 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000082">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000041"/>
+        <rdfs:comment>A stimulus, event, or object that serves to guide behavior, such as a retrieval cue, or that signals the presentation of another stimulus, event, or object, such as an unconditioned stimulus or reinforcement.</rdfs:comment>
+        <rdfs:label>cue</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000083 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000083">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>alcohol cues</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000084 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000084">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:comment>An event or stimulus that precedes some other event or stimulus and often elicits, signals, or sets the occasion for a particular behavior or response.</rdfs:comment>
+        <rdfs:label>antecedent stimuli</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000085 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000085">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>cocaine cues</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000086 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000086">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>conditioned stimulus</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000087 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000087">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>cue-triggered wanting</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000088 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000088">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>discriminitive stimulus</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000089 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000089">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>drug cues</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000090 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000090">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>drug paraphernalia</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000091 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000091">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>Environmental cues</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000092 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000092">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>Food cues</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000093 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000093">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>gambling cues</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000094 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000094">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>heroine cues</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000095 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000095">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>imagery</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000097 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000097">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>learned drug cues</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000098 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000098">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>motivational magnet</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000099 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000099">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>Nicotine cue</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000100 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000100">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>Opioid cue</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000101 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000101">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>Pavlovian cues (these are CS/US)</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000103 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000103">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>reward cues</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000104 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000104">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>sex cues</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000105 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000105">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>stimulus</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000107 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000107">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>stimulus</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000108 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000108">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>drug cue</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000109 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000109">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>reward cue</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000110 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000110">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>context</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000111 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000111">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>imagery</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000112 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000112">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>sign-tracking</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000113 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000113">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>goal-tracking</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000114 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000114">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>subliminal cues</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000115 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000115">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>trigger</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000116 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000116">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>visual cues</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000117 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000117">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label> unconditioned stimulus</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000118 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000118">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000082"/>
+        <rdfs:label>antecedent stimulus</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000121 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000121">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000042"/>
+        <rdfs:comment>An unrelenting desire, urge, or yearning. It is often one of the criteria for the diagnosis of substance or alcohol use disorder.</rdfs:comment>
+        <rdfs:label>craving</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000122 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000122">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000121"/>
+        <rdfs:comment>Physical cravings, often stemming from psychological triggers or underlying needs, are intense desires for a substance or behavior, often linked to addiction and influenced by factors like stress, environment, and brain chemistry</rdfs:comment>
+        <rdfs:label>physical craving</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000123 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000123">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000121"/>
+        <rdfs:comment>A psychological urge tied to habits, routines, or emotional states</rdfs:comment>
+        <rdfs:label>behavior craving</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000124 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000124">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000121"/>
+        <rdfs:label>compulsive drug wanting</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000125 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000125">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000121"/>
+        <rdfs:label>cue-induced craving</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000126 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000126">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000121"/>
+        <rdfs:label>desire</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000127 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000127">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000121"/>
+        <rdfs:label>drug craving</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000128 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000128">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000121"/>
+        <rdfs:label>motivation</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000129 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000129">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000121"/>
+        <rdfs:label>stress-exacerbated craving</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000130 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000130">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000121"/>
+        <rdfs:label>urges</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000131 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000131">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000121"/>
+        <rdfs:label>wanting </rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000132 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000132">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment>Incubation of craving refers to a preclinical phenomenon where cue-induced drug seeking increases progressively during forced abstinence</rdfs:comment>
+        <rdfs:label>incubation of craving</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000133 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000133">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment>A variation in the physiological processes of an organism that accompanies a disorder, irrespective of whether it directly causes the disorder. Also called biomarker. </rdfs:comment>
+        <rdfs:label>biomarker</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000134 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000134">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment>A stimulus or circumstance that produces reinforcement when it occurs in a dependent relationship, or contingency, with a response. Also called reinforcing stimulus.</rdfs:comment>
+        <rdfs:label>reinforcer</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000135 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000135">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000134"/>
+        <rdfs:label>primary reinforcer</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000136 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000136">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000134"/>
+        <rdfs:label>secondary reinforcer</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000144 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000144">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label>reward</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000145 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000145">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000144"/>
+        <rdfs:label>pleasure</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000146 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000146">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000144"/>
+        <rdfs:label>food rewards</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000147 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000147">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000144"/>
+        <rdfs:label>sugar</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000148 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000148">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000144"/>
+        <rdfs:label>cocaine</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000149 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000149">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000144"/>
+        <rdfs:label>amphetamine</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000150 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000150">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000144"/>
+        <rdfs:label>secondary reinforcer</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000151 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000151">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000150"/>
+        <rdfs:label>conditioned reinforcers</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000152 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000152">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label>punishment</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000153 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000153">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000152"/>
+        <rdfs:label>positive punishment</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000154 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000154">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/0000152"/>
+        <rdfs:label>negative punishment</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000155 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000155">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label>physical effects</rdfs:label>
+    </Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/0000156 -->
+
+    <Class rdf:about="http://purl.obolibrary.org/obo/0000156">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label>perception of the state</rdfs:label>
+    </Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi -->
+
